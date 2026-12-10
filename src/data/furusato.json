@@ -1,11 +1,57 @@
 {
-  "generated_at": "2026-12-09T13:07:34+09:00",
+  "generated_at": "2026-12-10T17:18:15+09:00",
   "mode": "live",
   "sources": [
     "yahoo"
   ],
-  "count": 486,
+  "count": 485,
   "items": [
+    {
+      "id": "yahoo-808_10001175",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "減農薬 サンふじ りんご 訳あり 約4. 5〜9kg C品 12〜50個入 長野 リンゴ 林檎 さんふじ サンフジ 小山 お歳暮 * ふるさと納税 ではありません",
+      "municipality": "",
+      "shop": "はちまるはち",
+      "price": 6280,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F808%2F10001175.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/808_10001175",
+      "review_average": 3.81,
+      "review_count": 63,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 9000.0
+      },
+      "per_1000": 1433.12,
+      "per_10000": 14331.2,
+      "cospa_score": 11.81,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-808_10001176",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "減農薬 サンふじ りんご 訳あり 約9kg C品  24〜50個入 長野 リンゴ 林檎 さんふじ サンフジ 小山 お歳暮 * ふるさと納税 ではありません",
+      "municipality": "",
+      "shop": "はちまるはち",
+      "price": 6280,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F808%2F10001176.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/808_10001176",
+      "review_average": 4.0,
+      "review_count": 74,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 9000.0
+      },
+      "per_1000": 1433.12,
+      "per_10000": 14331.2,
+      "cospa_score": 11.81,
+      "is_sample": false
+    },
     {
       "id": "yahoo-y-sf_3050237",
       "source": "yahoo",
@@ -49,7 +95,7 @@
       },
       "per_1000": 1000.0,
       "per_10000": 10000.0,
-      "cospa_score": 8.29,
+      "cospa_score": 8.24,
       "is_sample": false
     },
     {
@@ -72,53 +118,7 @@
       },
       "per_1000": 1000.0,
       "per_10000": 10000.0,
-      "cospa_score": 8.29,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-808_10001175",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "減農薬 サンふじ りんご 訳あり 約4. 5〜9kg C品 12〜50個入 長野 リンゴ 林檎 さんふじ サンフジ 小山 お歳暮 * ふるさと納税 ではありません",
-      "municipality": "",
-      "shop": "はちまるはち",
-      "price": 9280,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F808%2F10001175.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/808_10001175",
-      "review_average": 3.81,
-      "review_count": 63,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 9000.0
-      },
-      "per_1000": 969.83,
-      "per_10000": 9698.3,
-      "cospa_score": 8.04,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-808_10001176",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "減農薬 サンふじ りんご 訳あり 約9kg C品  24〜50個入 長野 リンゴ 林檎 さんふじ サンフジ 小山 お歳暮 * ふるさと納税 ではありません",
-      "municipality": "",
-      "shop": "はちまるはち",
-      "price": 9280,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2F808%2F10001176.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/808_10001176",
-      "review_average": 4.0,
-      "review_count": 74,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 9000.0
-      },
-      "per_1000": 969.83,
-      "per_10000": 9698.3,
-      "cospa_score": 8.04,
+      "cospa_score": 8.24,
       "is_sample": false
     },
     {
@@ -164,7 +164,7 @@
       },
       "per_1000": 869.57,
       "per_10000": 8695.7,
-      "cospa_score": 7.21,
+      "cospa_score": 7.17,
       "is_sample": false
     },
     {
@@ -177,8 +177,8 @@
       "price": 13000,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1686736.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1686736",
-      "review_average": 3.61,
-      "review_count": 133,
+      "review_average": 3.51,
+      "review_count": 143,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -187,7 +187,7 @@
       },
       "per_1000": 846.15,
       "per_10000": 8461.5,
-      "cospa_score": 7.01,
+      "cospa_score": 6.97,
       "is_sample": false
     },
     {
@@ -233,7 +233,7 @@
       },
       "per_1000": 714.29,
       "per_10000": 7142.9,
-      "cospa_score": 5.92,
+      "cospa_score": 5.89,
       "is_sample": false
     },
     {
@@ -256,7 +256,7 @@
       },
       "per_1000": 714.29,
       "per_10000": 7142.9,
-      "cospa_score": 5.92,
+      "cospa_score": 5.89,
       "is_sample": false
     },
     {
@@ -279,7 +279,7 @@
       },
       "per_1000": 666.67,
       "per_10000": 6666.7,
-      "cospa_score": 5.52,
+      "cospa_score": 5.49,
       "is_sample": false
     },
     {
@@ -302,7 +302,7 @@
       },
       "per_1000": 666.67,
       "per_10000": 6666.7,
-      "cospa_score": 5.52,
+      "cospa_score": 5.49,
       "is_sample": false
     },
     {
@@ -325,7 +325,30 @@
       },
       "per_1000": 666.67,
       "per_10000": 6666.7,
-      "cospa_score": 5.52,
+      "cospa_score": 5.49,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_363078",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 【先行予約】【ご家庭用】和歌山有田みかん約7kg(2L、3Lサイズ) ｜ みかん 和歌山県美浜町",
+      "municipality": "和歌山県美浜町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 11000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F363078.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_363078",
+      "review_average": 3.98,
+      "review_count": 96,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 7000.0
+      },
+      "per_1000": 636.36,
+      "per_10000": 6363.6,
+      "cospa_score": 5.24,
       "is_sample": false
     },
     {
@@ -348,7 +371,7 @@
       },
       "per_1000": 625.0,
       "per_10000": 6250.0,
-      "cospa_score": 5.18,
+      "cospa_score": 5.15,
       "is_sample": false
     },
     {
@@ -361,8 +384,8 @@
       "price": 8000,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1696077.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1696077",
-      "review_average": 4.57,
-      "review_count": 360,
+      "review_average": 4.56,
+      "review_count": 379,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -371,7 +394,7 @@
       },
       "per_1000": 625.0,
       "per_10000": 6250.0,
-      "cospa_score": 5.18,
+      "cospa_score": 5.15,
       "is_sample": false
     },
     {
@@ -394,7 +417,7 @@
       },
       "per_1000": 625.0,
       "per_10000": 6250.0,
-      "cospa_score": 5.18,
+      "cospa_score": 5.15,
       "is_sample": false
     },
     {
@@ -417,7 +440,7 @@
       },
       "per_1000": 625.0,
       "per_10000": 6250.0,
-      "cospa_score": 5.18,
+      "cospa_score": 5.15,
       "is_sample": false
     },
     {
@@ -440,7 +463,7 @@
       },
       "per_1000": 625.0,
       "per_10000": 6250.0,
-      "cospa_score": 5.18,
+      "cospa_score": 5.15,
       "is_sample": false
     },
     {
@@ -463,7 +486,7 @@
       },
       "per_1000": 588.24,
       "per_10000": 5882.4,
-      "cospa_score": 4.87,
+      "cospa_score": 4.85,
       "is_sample": false
     },
     {
@@ -486,7 +509,7 @@
       },
       "per_1000": 550.0,
       "per_10000": 5500.0,
-      "cospa_score": 4.56,
+      "cospa_score": 4.53,
       "is_sample": false
     },
     {
@@ -509,21 +532,21 @@
       },
       "per_1000": 533.33,
       "per_10000": 5333.3,
-      "cospa_score": 4.42,
+      "cospa_score": 4.39,
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_651395",
+      "id": "yahoo-furunavi_162886",
       "source": "yahoo",
       "category": "fruit",
-      "name": "ふるさと納税 【愛媛みかん】 先行予約 訳あり 5kg みかん 愛媛◆ 愛媛県愛南町",
-      "municipality": "愛媛県愛南町",
+      "name": "ふるさと納税 【先行予約】【ご家庭用】和歌山有田みかん約5kg(S、Mサイズ) ｜ みかん 和歌山県美浜町",
+      "municipality": "和歌山県美浜町",
       "shop": "ふるなび(ふるさと納税)",
       "price": 10000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F651395.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_651395",
-      "review_average": 4.73,
-      "review_count": 56,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F162886.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_162886",
+      "review_average": 4.09,
+      "review_count": 183,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -532,7 +555,30 @@
       },
       "per_1000": 500.0,
       "per_10000": 5000.0,
-      "cospa_score": 4.14,
+      "cospa_score": 4.12,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_162890",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 【ご家庭用】和歌山 有田みかん 約5kg (SS・S・Mサイズ)  ｜ みかん 和歌山県美浜町",
+      "municipality": "和歌山県美浜町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 10000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F162890.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_162890",
+      "review_average": 3.98,
+      "review_count": 62,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 5000.0
+      },
+      "per_1000": 500.0,
+      "per_10000": 5000.0,
+      "cospa_score": 4.12,
       "is_sample": false
     },
     {
@@ -555,30 +601,7 @@
       },
       "per_1000": 500.0,
       "per_10000": 5000.0,
-      "cospa_score": 4.14,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3074152",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 愛南町 【先行予約】訳あり 愛媛みかん 5kg 発送時期 2026年11月以降 清家ばんかんビレッジ◆",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 10000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3074152.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3074152",
-      "review_average": 4.45,
-      "review_count": 56,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 5000.0
-      },
-      "per_1000": 500.0,
-      "per_10000": 5000.0,
-      "cospa_score": 4.14,
+      "cospa_score": 4.12,
       "is_sample": false
     },
     {
@@ -615,7 +638,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1389616.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1389616",
       "review_average": 4.55,
-      "review_count": 1883,
+      "review_count": 1892,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -693,7 +716,7 @@
       },
       "per_1000": 461.54,
       "per_10000": 4615.4,
-      "cospa_score": 3.82,
+      "cospa_score": 3.8,
       "is_sample": false
     },
     {
@@ -739,7 +762,7 @@
       },
       "per_1000": 454.55,
       "per_10000": 4545.5,
-      "cospa_score": 3.77,
+      "cospa_score": 3.75,
       "is_sample": false
     },
     {
@@ -762,7 +785,30 @@
       },
       "per_1000": 416.67,
       "per_10000": 4166.7,
-      "cospa_score": 3.45,
+      "cospa_score": 3.43,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_1402869",
+      "source": "yahoo",
+      "category": "seafood",
+      "name": "ふるさと納税 泉佐野市 銀鮭切り身 2kg(約18切れ)訳あり 規格外 サーモン",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 14000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1402869.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1402869",
+      "review_average": 4.05,
+      "review_count": 146,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 2000.0
+      },
+      "per_1000": 142.86,
+      "per_10000": 1428.6,
+      "cospa_score": 3.43,
       "is_sample": false
     },
     {
@@ -785,7 +831,7 @@
       },
       "per_1000": 416.67,
       "per_10000": 4166.7,
-      "cospa_score": 3.45,
+      "cospa_score": 3.43,
       "is_sample": false
     },
     {
@@ -808,29 +854,6 @@
       },
       "per_1000": 416.67,
       "per_10000": 4166.7,
-      "cospa_score": 3.45,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_1402869",
-      "source": "yahoo",
-      "category": "seafood",
-      "name": "ふるさと納税 泉佐野市 銀鮭切身 2kg(約18切れ)訳あり 規格外 サーモン",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 14000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1402869.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1402869",
-      "review_average": 4.05,
-      "review_count": 146,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 2000.0
-      },
-      "per_1000": 142.86,
-      "per_10000": 1428.6,
       "cospa_score": 3.43,
       "is_sample": false
     },
@@ -838,7 +861,7 @@
       "id": "yahoo-y-sf_1402869",
       "source": "yahoo",
       "category": "seafood",
-      "name": "ふるさと納税 泉佐野市 銀鮭切身 2kg(約18切れ)訳あり 規格外 サーモン",
+      "name": "ふるさと納税 泉佐野市 銀鮭切り身 2kg(約18切れ)訳あり 規格外 サーモン",
       "municipality": "",
       "shop": "さとふる",
       "price": 14000,
@@ -914,7 +937,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3135822.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3135822",
       "review_average": 4.71,
-      "review_count": 646,
+      "review_count": 648,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -983,7 +1006,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3140337.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3140337",
       "review_average": 4.8,
-      "review_count": 89,
+      "review_count": 90,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -1015,7 +1038,7 @@
       },
       "per_1000": 384.62,
       "per_10000": 3846.2,
-      "cospa_score": 3.19,
+      "cospa_score": 3.17,
       "is_sample": false
     },
     {
@@ -1052,7 +1075,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1731782.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1731782",
       "review_average": 4.93,
-      "review_count": 168,
+      "review_count": 169,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -1084,30 +1107,7 @@
       },
       "per_1000": 333.33,
       "per_10000": 3333.3,
-      "cospa_score": 2.76,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_462025",
-      "source": "yahoo",
-      "category": "seafood",
-      "name": "ふるさと納税 【予約：2026年10月中旬から順次発送】とれたて新鮮！活ホタテ貝2kgと活牡蠣2年物2kg ( 海鮮 魚介 貝 帆立 ほたて ホタテ カキ か.. 北海道北見市",
-      "municipality": "北海道北見市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 18500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F462025.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_462025",
-      "review_average": 4.72,
-      "review_count": 46,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 2000.0
-      },
-      "per_1000": 108.11,
-      "per_10000": 1081.1,
-      "cospa_score": 2.59,
+      "cospa_score": 2.75,
       "is_sample": false
     },
     {
@@ -1120,8 +1120,8 @@
       "price": 8000,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1557599.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1557599",
-      "review_average": 4.11,
-      "review_count": 175,
+      "review_average": 4.12,
+      "review_count": 176,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -1130,7 +1130,7 @@
       },
       "per_1000": 312.5,
       "per_10000": 3125.0,
-      "cospa_score": 2.59,
+      "cospa_score": 2.58,
       "is_sample": false
     },
     {
@@ -1153,7 +1153,7 @@
       },
       "per_1000": 312.5,
       "per_10000": 3125.0,
-      "cospa_score": 2.59,
+      "cospa_score": 2.58,
       "is_sample": false
     },
     {
@@ -1180,6 +1180,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-furunavi_563860",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 くまもと梨 約3.5kg 梨 熊本県産 熊本県長洲町",
+      "municipality": "熊本県長洲町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 11500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F563860.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_563860",
+      "review_average": 3.7,
+      "review_count": 43,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3500.0
+      },
+      "per_1000": 304.35,
+      "per_10000": 3043.5,
+      "cospa_score": 2.51,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-furusato_1508877",
       "source": "yahoo",
       "category": "fruit",
@@ -1190,7 +1213,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1508877.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1508877",
       "review_average": 4.37,
-      "review_count": 1443,
+      "review_count": 1444,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -1199,7 +1222,7 @@
       },
       "per_1000": 300.0,
       "per_10000": 3000.0,
-      "cospa_score": 2.49,
+      "cospa_score": 2.47,
       "is_sample": false
     },
     {
@@ -1222,7 +1245,7 @@
       },
       "per_1000": 300.0,
       "per_10000": 3000.0,
-      "cospa_score": 2.49,
+      "cospa_score": 2.47,
       "is_sample": false
     },
     {
@@ -1268,7 +1291,7 @@
       },
       "per_1000": 277.78,
       "per_10000": 2777.8,
-      "cospa_score": 2.3,
+      "cospa_score": 2.29,
       "is_sample": false
     },
     {
@@ -1315,29 +1338,6 @@
       "per_1000": 352.94,
       "per_10000": 3529.4,
       "cospa_score": 2.22,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furusatochoice_6579950",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 ブレンド 熊本県 高森町  5営業日以内発送予定 チョイス限定寄附額 米 お米 新米 令和8年産 阿蘇だわら 計10kg ( 5kg × 2袋 ) ブレンド米 熊…",
-      "municipality": "熊本県高森町",
-      "shop": "ふるさとチョイス",
-      "price": 10000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F6579950.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_6579950",
-      "review_average": 4.83,
-      "review_count": 23,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 1000.0,
-      "per_10000": 10000.0,
-      "cospa_score": 2.2,
       "is_sample": false
     },
     {
@@ -1429,7 +1429,7 @@
       },
       "per_1000": 952.38,
       "per_10000": 9523.8,
-      "cospa_score": 2.1,
+      "cospa_score": 2.14,
       "is_sample": false
     },
     {
@@ -1452,7 +1452,7 @@
       },
       "per_1000": 250.0,
       "per_10000": 2500.0,
-      "cospa_score": 2.07,
+      "cospa_score": 2.06,
       "is_sample": false
     },
     {
@@ -1475,30 +1475,7 @@
       },
       "per_1000": 250.0,
       "per_10000": 2500.0,
-      "cospa_score": 2.07,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3063962",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 愛南町 【紅まどんな と同品種】【訳あり】みかん職人の夢オレンジ5kg 夢おれんじ みかん職人武田屋◆",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3063962.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3063962",
-      "review_average": 4.51,
-      "review_count": 55,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 5000.0
-      },
-      "per_1000": 250.0,
-      "per_10000": 2500.0,
-      "cospa_score": 2.07,
+      "cospa_score": 2.06,
       "is_sample": false
     },
     {
@@ -1535,7 +1512,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1487283.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1487283",
       "review_average": 4.26,
-      "review_count": 460,
+      "review_count": 462,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -1594,6 +1571,98 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_1625485",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 大網白里市 千葉県産『房乃誉』無洗米 10kg(5kg×2袋)",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 11500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1625485.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1625485",
+      "review_average": 3.83,
+      "review_count": 54,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 869.57,
+      "per_10000": 8695.7,
+      "cospa_score": 1.96,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_557507",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 甲佐の輝き 無洗米 16kg ブレンド米 訳あり 令和8年産【価格改定ZT】 熊本県甲佐町",
+      "municipality": "熊本県甲佐町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 18500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F557507.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_557507",
+      "review_average": 4.3,
+      "review_count": 104,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 16000.0
+      },
+      "per_1000": 864.86,
+      "per_10000": 8648.6,
+      "cospa_score": 1.94,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3114270",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米16kg　令和8年産【ZV】",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 18500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3114270.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3114270",
+      "review_average": 3.34,
+      "review_count": 38,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 16000.0
+      },
+      "per_1000": 864.86,
+      "per_10000": 8648.6,
+      "cospa_score": 1.94,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3114270",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米16kg　令和8年産【ZV】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 18500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3114270.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3114270",
+      "review_average": 3.89,
+      "review_count": 220,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 16000.0
+      },
+      "per_1000": 864.86,
+      "per_10000": 8648.6,
+      "cospa_score": 1.94,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-furusato_1742796",
       "source": "yahoo",
       "category": "meat",
@@ -1617,29 +1686,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1625485",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 大網白里市 千葉県産『房乃誉』無洗米 10kg(5kg×2袋)",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 11500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1625485.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1625485",
-      "review_average": 3.89,
-      "review_count": 53,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 869.57,
-      "per_10000": 8695.7,
-      "cospa_score": 1.91,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_1071620",
       "source": "yahoo",
       "category": "fruit",
@@ -1659,75 +1705,6 @@
       },
       "per_1000": 230.77,
       "per_10000": 2307.7,
-      "cospa_score": 1.91,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_557507",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 甲佐の輝き 無洗米 16kg ブレンド米 訳あり 令和8年産【価格改定ZT】 熊本県甲佐町",
-      "municipality": "熊本県甲佐町",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 18500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F557507.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_557507",
-      "review_average": 4.3,
-      "review_count": 104,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 16000.0
-      },
-      "per_1000": 864.86,
-      "per_10000": 8648.6,
-      "cospa_score": 1.9,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_3114270",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米16kg　令和8年産【ZV】",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 18500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3114270.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3114270",
-      "review_average": 3.34,
-      "review_count": 38,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 16000.0
-      },
-      "per_1000": 864.86,
-      "per_10000": 8648.6,
-      "cospa_score": 1.9,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3114270",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米16kg　令和8年産【ZV】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 18500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3114270.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3114270",
-      "review_average": 3.89,
-      "review_count": 220,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 16000.0
-      },
-      "per_1000": 864.86,
-      "per_10000": 8648.6,
       "cospa_score": 1.9,
       "is_sample": false
     },
@@ -1755,29 +1732,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1273236",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 那智勝浦町 家庭用 小さな有田みかん2.5kg+250g(傷み補償分)【光センサー選果】【家庭用わけあり】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 11000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1273236.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1273236",
-      "review_average": 4.32,
-      "review_count": 97,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 2500.0
-      },
-      "per_1000": 227.27,
-      "per_10000": 2272.7,
-      "cospa_score": 1.88,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-furunavi_566636",
       "source": "yahoo",
       "category": "daily",
@@ -1797,6 +1751,52 @@
       },
       "per_1000": 1.25,
       "per_10000": 12.5,
+      "cospa_score": 1.87,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1273236",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 那智勝浦町 家庭用 小さな有田みかん2.5kg+250g(傷み補償分)【光センサー選果】【家庭用わけあり】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 11000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1273236.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1273236",
+      "review_average": 4.32,
+      "review_count": 97,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 2500.0
+      },
+      "per_1000": 227.27,
+      "per_10000": 2272.7,
+      "cospa_score": 1.87,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3235785",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 境町 新米 米 最短2日後発送 2種食べ比べ10kg 令和8年産 茨城県産 人気",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 12000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3235785.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3235785",
+      "review_average": 4.61,
+      "review_count": 28,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 833.33,
+      "per_10000": 8333.3,
       "cospa_score": 1.87,
       "is_sample": false
     },
@@ -1939,29 +1939,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_3235785",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 境町 新米 米 最短2日後発送 2種食べ比べ10kg 令和8年産 茨城県産 人気",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 12000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3235785.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3235785",
-      "review_average": 4.61,
-      "review_count": 28,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 833.33,
-      "per_10000": 8333.3,
-      "cospa_score": 1.83,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-furunavi_936870",
       "source": "yahoo",
       "category": "seafood",
@@ -2050,7 +2027,7 @@
       },
       "per_1000": 214.29,
       "per_10000": 2142.9,
-      "cospa_score": 1.78,
+      "cospa_score": 1.77,
       "is_sample": false
     },
     {
@@ -2074,6 +2051,75 @@
       "per_1000": 277.78,
       "per_10000": 2777.8,
       "cospa_score": 1.75,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3185502",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米10kg　令和8年産【ZP】",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3185502.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3185502",
+      "review_average": 3.4,
+      "review_count": 90,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 769.23,
+      "per_10000": 7692.3,
+      "cospa_score": 1.73,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1206764",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 大網白里市 【新米 令和8年産】千葉県産「粒すけ」精米 10kg(5kg×2袋)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1206764.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1206764",
+      "review_average": 4.58,
+      "review_count": 36,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 769.23,
+      "per_10000": 7692.3,
+      "cospa_score": 1.73,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3185502",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米10kg　令和8年産【ZP】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3185502.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3185502",
+      "review_average": 4.29,
+      "review_count": 48,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 769.23,
+      "per_10000": 7692.3,
+      "cospa_score": 1.73,
       "is_sample": false
     },
     {
@@ -2123,75 +2169,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_3185502",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米10kg　令和8年産【ZP】",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3185502.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3185502",
-      "review_average": 3.4,
-      "review_count": 90,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 769.23,
-      "per_10000": 7692.3,
-      "cospa_score": 1.69,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1206764",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 大網白里市 【新米 令和8年産】千葉県産「粒すけ」精米 10kg(5kg×2袋)",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1206764.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1206764",
-      "review_average": 4.58,
-      "review_count": 36,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 769.23,
-      "per_10000": 7692.3,
-      "cospa_score": 1.69,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3185502",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 甲佐町 『甲佐の輝き』無洗米10kg　令和8年産【ZP】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3185502.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3185502",
-      "review_average": 4.29,
-      "review_count": 48,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 769.23,
-      "per_10000": 7692.3,
-      "cospa_score": 1.69,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_3097897",
       "source": "yahoo",
       "category": "seafood",
@@ -2235,6 +2212,98 @@
       "per_1000": 645.16,
       "per_10000": 6451.6,
       "cospa_score": 1.65,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_452880",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米 新米 令和8年産 コシヒカリ 10kg 12月発送 茨城県八千代町",
+      "municipality": "茨城県八千代町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 14000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F452880.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_452880",
+      "review_average": 4.34,
+      "review_count": 68,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 714.29,
+      "per_10000": 7142.9,
+      "cospa_score": 1.61,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_1202010",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 大網白里市 【新米 令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 10kg (5kg ×2袋)",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 14000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1202010.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1202010",
+      "review_average": 4.59,
+      "review_count": 46,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 714.29,
+      "per_10000": 7142.9,
+      "cospa_score": 1.61,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1202010",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 大網白里市 【新米 令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 10kg (5kg ×2袋)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 14000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1202010.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1202010",
+      "review_average": 4.27,
+      "review_count": 33,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 714.29,
+      "per_10000": 7142.9,
+      "cospa_score": 1.61,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3039998",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米子市 新米!令和8年産 大山しらゆき米 10kg (精白 コシヒカリ 5kg×2)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 14000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3039998.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3039998",
+      "review_average": 4.62,
+      "review_count": 154,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 714.29,
+      "per_10000": 7142.9,
+      "cospa_score": 1.61,
       "is_sample": false
     },
     {
@@ -2330,29 +2399,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_452880",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 新米 令和8年産 コシヒカリ 10kg 12月発送 茨城県八千代町",
-      "municipality": "茨城県八千代町",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 14000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F452880.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_452880",
-      "review_average": 4.34,
-      "review_count": 68,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 714.29,
-      "per_10000": 7142.9,
-      "cospa_score": 1.57,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-furusatochoice_5609255",
       "source": "yahoo",
       "category": "seafood",
@@ -2376,29 +2422,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1202010",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 大網白里市 【新米 令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 10kg (5kg ×2袋)",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 14000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1202010.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1202010",
-      "review_average": 4.59,
-      "review_count": 46,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 714.29,
-      "per_10000": 7142.9,
-      "cospa_score": 1.57,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-furusato_3193115",
       "source": "yahoo",
       "category": "seafood",
@@ -2408,8 +2431,8 @@
       "price": 23000,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3193115.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3193115",
-      "review_average": 4.68,
-      "review_count": 85,
+      "review_average": 4.67,
+      "review_count": 87,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -2418,52 +2441,6 @@
       },
       "per_1000": 65.22,
       "per_10000": 652.2,
-      "cospa_score": 1.57,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1202010",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 大網白里市 【新米 令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 10kg (5kg ×2袋)",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 14000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1202010.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1202010",
-      "review_average": 4.29,
-      "review_count": 34,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 714.29,
-      "per_10000": 7142.9,
-      "cospa_score": 1.57,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3039998",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米子市 新米!令和8年産 大山しらゆき米 10kg (精白 コシヒカリ 5kg×2)",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 14000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3039998.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3039998",
-      "review_average": 4.62,
-      "review_count": 154,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 714.29,
-      "per_10000": 7142.9,
       "cospa_score": 1.57,
       "is_sample": false
     },
@@ -2491,29 +2468,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furusatochoice_4487006",
-      "source": "yahoo",
-      "category": "seafood",
-      "name": "ふるさと納税 魚貝類 ホタテ 北海道 枝幸町  12／21入金確認まで年内配送 訳ありじゃない 正規品 たっぷり1.3kg 北海道 オホーツク産 冷凍ホタテ貝柱（お刺身…",
-      "municipality": "北海道枝幸町",
-      "shop": "ふるさとチョイス",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F4487006.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_4487006",
-      "review_average": 4.67,
-      "review_count": 46,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1300.0
-      },
-      "per_1000": 65.0,
-      "per_10000": 650.0,
-      "cospa_score": 1.56,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-furusato_1571717",
       "source": "yahoo",
       "category": "meat",
@@ -2523,8 +2477,8 @@
       "price": 17000,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1571717.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1571717",
-      "review_average": 4.44,
-      "review_count": 103,
+      "review_average": 4.45,
+      "review_count": 105,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -2579,6 +2533,29 @@
       },
       "per_1000": 9.6,
       "per_10000": 96.0,
+      "cospa_score": 1.55,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1120894",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米 土浦市 令和8年産 茨城県産 コシヒカリ　精米 合計10kg (5kg×2袋)茨城のお米",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 14500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1120894.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1120894",
+      "review_average": 4.72,
+      "review_count": 25,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 689.66,
+      "per_10000": 6896.6,
       "cospa_score": 1.55,
       "is_sample": false
     },
@@ -2698,29 +2675,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1120894",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 土浦市 令和8年産 茨城県産 コシヒカリ　精米 合計10kg (5kg×2袋)茨城のお米",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 14500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1120894.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1120894",
-      "review_average": 4.72,
-      "review_count": 25,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 689.66,
-      "per_10000": 6896.6,
-      "cospa_score": 1.52,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-furunavi_105716",
       "source": "yahoo",
       "category": "fruit",
@@ -2740,7 +2694,99 @@
       },
       "per_1000": 182.0,
       "per_10000": 1820.0,
-      "cospa_score": 1.51,
+      "cospa_score": 1.5,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3131639",
+      "source": "yahoo",
+      "category": "seafood",
+      "name": "ふるさと納税 紋別市 【訳あり】特大4L〜5L_ボイル本ずわいがに肩脚　4〜5肩(約1.5kg)",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 24000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3131639.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3131639",
+      "review_average": 4.25,
+      "review_count": 44,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1500.0
+      },
+      "per_1000": 62.5,
+      "per_10000": 625.0,
+      "cospa_score": 1.5,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3236183",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 境町 ◎新米/無洗米◎  コシヒカリ 10kg(5kg×2袋) 米 茨城県産 【最短2日後発送】K2454",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 15000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3236183.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3236183",
+      "review_average": 4.13,
+      "review_count": 23,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 666.67,
+      "per_10000": 6666.7,
+      "cospa_score": 1.5,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1260610",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 大網白里市 【令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 20kg 無洗米 ( 5kg ×4袋)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 30000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1260610.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1260610",
+      "review_average": 4.51,
+      "review_count": 117,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 20000.0
+      },
+      "per_1000": 666.67,
+      "per_10000": 6666.7,
+      "cospa_score": 1.5,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1260615",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 大網白里市 【新米 令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 10kg 無洗米 (5kg ×2袋)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 15000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1260615.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1260615",
+      "review_average": 4.54,
+      "review_count": 96,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 666.67,
+      "per_10000": 6666.7,
+      "cospa_score": 1.5,
       "is_sample": false
     },
     {
@@ -2770,7 +2816,7 @@
       "id": "yahoo-y-furusato_3144544",
       "source": "yahoo",
       "category": "meat",
-      "name": "ふるさと納税 福智町 【年内発送】Best4バーグ ハンバーグ 20個セット(合挽4種 各5個)",
+      "name": "ふるさと納税 福智町 Best4バーグ ハンバーグ 20個セット(合挽4種 各5個)",
       "municipality": "",
       "shop": "Yahoo!ふるさと納税",
       "price": 11500,
@@ -2790,86 +2836,17 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_3236183",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 境町 ◎新米/無洗米◎  コシヒカリ 10kg(5kg×2袋) 米 茨城県産 【最短2日後発送】K2454",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3236183.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3236183",
-      "review_average": 4.13,
-      "review_count": 23,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 666.67,
-      "per_10000": 6666.7,
-      "cospa_score": 1.47,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1260610",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 大網白里市 【令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 20kg 無洗米 ( 5kg ×4袋)",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 30000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1260610.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1260610",
-      "review_average": 4.51,
-      "review_count": 117,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 20000.0
-      },
-      "per_1000": 666.67,
-      "per_10000": 6666.7,
-      "cospa_score": 1.47,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1260615",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 大網白里市 【新米 令和8年産】2年連続特A評価! 千葉県 米 コシヒカリ 10kg 無洗米 (5kg ×2袋)",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1260615.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1260615",
-      "review_average": 4.54,
-      "review_count": 96,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 666.67,
-      "per_10000": 6666.7,
-      "cospa_score": 1.47,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_3144544",
       "source": "yahoo",
       "category": "meat",
-      "name": "ふるさと納税 福智町 【年内発送】Best4バーグ ハンバーグ 20個セット(合挽4種 各5個)",
+      "name": "ふるさと納税 福智町 Best4バーグ ハンバーグ 20個セット(合挽4種 各5個)",
       "municipality": "",
       "shop": "さとふる",
       "price": 11500,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3144544.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3144544",
-      "review_average": 4.56,
-      "review_count": 147,
+      "review_average": 4.57,
+      "review_count": 148,
       "in_stock": true,
       "amount": {
         "kind": "count",
@@ -2924,29 +2901,6 @@
       },
       "per_1000": 60.0,
       "per_10000": 600.0,
-      "cospa_score": 1.44,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1144987",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 太宰府市 うるう農園の冷凍あまおう2kg",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 11500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1144987.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1144987",
-      "review_average": 4.36,
-      "review_count": 44,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 2000.0
-      },
-      "per_1000": 173.91,
-      "per_10000": 1739.1,
       "cospa_score": 1.44,
       "is_sample": false
     },
@@ -3020,6 +2974,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-sf_1144987",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 太宰府市 うるう農園の冷凍あまおう2kg",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 11500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1144987.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1144987",
+      "review_average": 4.36,
+      "review_count": 44,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 2000.0
+      },
+      "per_1000": 173.91,
+      "per_10000": 1739.1,
+      "cospa_score": 1.43,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_3169523",
       "source": "yahoo",
       "category": "meat",
@@ -3069,7 +3046,7 @@
       "id": "yahoo-furunavi_696280",
       "source": "yahoo",
       "category": "meat",
-      "name": "ふるさと納税 AA61-31 【年内発送】どっちのハンバーグ!?デミグラスソース20個セット（ビーフ・合挽 各10個） ハンバーグ 福岡県福智町",
+      "name": "ふるさと納税 AA61-31 どっちのハンバーグ!?デミグラスソース20個セット（ビーフ・合挽 各10個） ハンバーグ 福岡県福智町",
       "municipality": "福岡県福智町",
       "shop": "ふるなび(ふるさと納税)",
       "price": 12000,
@@ -3158,10 +3135,33 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_3173685",
+      "source": "yahoo",
+      "category": "seafood",
+      "name": "ふるさと納税 気仙沼市 訳あり サーモン 切り落とし おさしみ用 1kg 125gx8p [20564313] 鮭",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 17000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3173685.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3173685",
+      "review_average": 4.39,
+      "review_count": 185,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1000.0
+      },
+      "per_1000": 58.82,
+      "per_10000": 588.2,
+      "cospa_score": 1.41,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_3121420",
       "source": "yahoo",
       "category": "meat",
-      "name": "ふるさと納税 福智町 【年内発送】どっちのハンバーグ!?デミグラスソース20個セット",
+      "name": "ふるさと納税 福智町 どっちのハンバーグ!?デミグラスソース20個セット",
       "municipality": "",
       "shop": "さとふる",
       "price": 12000,
@@ -3201,6 +3201,29 @@
       "per_1000": 58.82,
       "per_10000": 588.2,
       "cospa_score": 1.41,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_1144534",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 川西町 令和8年産　山形県産　雪若丸　10kg(5kg×2袋)",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 16500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1144534.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1144534",
+      "review_average": 4.68,
+      "review_count": 37,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 606.06,
+      "per_10000": 6060.6,
+      "cospa_score": 1.36,
       "is_sample": false
     },
     {
@@ -3342,6 +3365,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-furunavi_128367",
+      "source": "yahoo",
+      "category": "seafood",
+      "name": "ふるさと納税 18-216 【年内配送】北海道オホーツク海産ホタテ玉冷バラエティサイズ(1kg)｜ ほたて 刺身用 訳あり 大粒から小粒までサイズいろい.. 北海道紋別市",
+      "municipality": "北海道紋別市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 18000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F128367.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_128367",
+      "review_average": 4.84,
+      "review_count": 1146,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1000.0
+      },
+      "per_1000": 55.56,
+      "per_10000": 555.6,
+      "cospa_score": 1.33,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-furunavi_199259",
       "source": "yahoo",
       "category": "seafood",
@@ -3434,29 +3480,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1144534",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 川西町 令和8年産　山形県産　雪若丸　10kg(5kg×2袋)",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 16500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1144534.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1144534",
-      "review_average": 4.68,
-      "review_count": 37,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 606.06,
-      "per_10000": 6060.6,
-      "cospa_score": 1.33,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-furusato_3000691",
       "source": "yahoo",
       "category": "seafood",
@@ -3490,7 +3513,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3050597.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3050597",
       "review_average": 4.6,
-      "review_count": 443,
+      "review_count": 444,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -3618,6 +3641,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_1283246",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 大網白里市 【令和8年産】2年連続特A評価!　千葉県 米 コシヒカリ 5kg 無洗米 ( 5kg ×1袋)",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 8500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1283246.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1283246",
+      "review_average": 4.63,
+      "review_count": 27,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 5000.0
+      },
+      "per_1000": 588.24,
+      "per_10000": 5882.4,
+      "cospa_score": 1.32,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-furusato_3288332",
       "source": "yahoo",
       "category": "daily",
@@ -3638,6 +3684,29 @@
       "per_1000": 30.77,
       "per_10000": 307.7,
       "cospa_score": 1.32,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_591199",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 新米 令和8年産 はえぬき  無洗米 15kg ja-hamxb15 山形県村山市",
+      "municipality": "山形県村山市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 26000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F591199.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_591199",
+      "review_average": 4.47,
+      "review_count": 40,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 15000.0
+      },
+      "per_1000": 576.92,
+      "per_10000": 5769.2,
+      "cospa_score": 1.3,
       "is_sample": false
     },
     {
@@ -3687,29 +3756,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1283246",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 大網白里市 【令和8年産】2年連続特A評価!　千葉県 米 コシヒカリ 5kg 無洗米 ( 5kg ×1袋)",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 8500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1283246.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1283246",
-      "review_average": 4.63,
-      "review_count": 27,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 5000.0
-      },
-      "per_1000": 588.24,
-      "per_10000": 5882.4,
-      "cospa_score": 1.29,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-furusato_3059296",
       "source": "yahoo",
       "category": "daily",
@@ -3730,29 +3776,6 @@
       "per_1000": 3.57,
       "per_10000": 35.7,
       "cospa_score": 1.28,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_591199",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 新米 令和8年産 はえぬき  無洗米 15kg ja-hamxb15 山形県村山市",
-      "municipality": "山形県村山市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 26000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F591199.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_591199",
-      "review_average": 4.47,
-      "review_count": 40,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 15000.0
-      },
-      "per_1000": 576.92,
-      "per_10000": 5769.2,
-      "cospa_score": 1.27,
       "is_sample": false
     },
     {
@@ -3789,7 +3812,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1510665.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1510665",
       "review_average": 4.57,
-      "review_count": 1309,
+      "review_count": 1310,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -3871,6 +3894,52 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_3102562",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 沼田町 令和8年産 特Aランク米 ななつぼし 精米 10kg(5kg×2袋)【5月発送】 nr-2839",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 18000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3102562.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3102562",
+      "review_average": 4.19,
+      "review_count": 36,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 555.56,
+      "per_10000": 5555.6,
+      "cospa_score": 1.25,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1281100",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 新庄市 令和8年産【先行受付】 山形県産 はえぬき 無洗米5kg×2袋　計10kg",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 18000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1281100.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1281100",
+      "review_average": 4.61,
+      "review_count": 252,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 555.56,
+      "per_10000": 5555.6,
+      "cospa_score": 1.25,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-furunavi_914166",
       "source": "yahoo",
       "category": "fruit",
@@ -3917,25 +3986,25 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_3102562",
+      "id": "yahoo-furunavi_454123",
       "source": "yahoo",
       "category": "rice",
-      "name": "ふるさと納税 沼田町 令和8年産 特Aランク米 ななつぼし 精米 10kg(5kg×2袋)【5月発送】 nr-2839",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 18000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3102562.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3102562",
-      "review_average": 4.19,
-      "review_count": 36,
+      "name": "ふるさと納税 年内発送 無洗米 令和8年産 食べ比べ 10kg 新米 熊本県玉東町",
+      "municipality": "熊本県玉東町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 18500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F454123.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_454123",
+      "review_average": 4.68,
+      "review_count": 25,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
         "value": 10000.0
       },
-      "per_1000": 555.56,
-      "per_10000": 5555.6,
+      "per_1000": 540.54,
+      "per_10000": 5405.4,
       "cospa_score": 1.22,
       "is_sample": false
     },
@@ -3959,29 +4028,6 @@
       },
       "per_1000": 3.87,
       "per_10000": 38.7,
-      "cospa_score": 1.22,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1281100",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 新庄市 令和8年産【先行受付】 山形県産 はえぬき 無洗米5kg×2袋　計10kg",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 18000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1281100.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1281100",
-      "review_average": 4.61,
-      "review_count": 252,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 555.56,
-      "per_10000": 5555.6,
       "cospa_score": 1.22,
       "is_sample": false
     },
@@ -4055,26 +4101,49 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_454123",
+      "id": "yahoo-furunavi_770125",
       "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 年内発送 無洗米 令和8年産 食べ比べ 10kg 新米 熊本県玉東町",
-      "municipality": "熊本県玉東町",
+      "category": "seafood",
+      "name": "ふるさと納税 御礼！ランキング第1位獲得！高評価★4.9 訳あり ホタテ 400g（ほたて 帆立 貝柱 冷凍 ） 北海道別海町",
+      "municipality": "北海道別海町",
       "shop": "ふるなび(ふるさと納税)",
-      "price": 18500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F454123.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_454123",
-      "review_average": 4.68,
-      "review_count": 25,
+      "price": 8100,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F770125.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_770125",
+      "review_average": 4.72,
+      "review_count": 254,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 10000.0
+        "value": 400.0
       },
-      "per_1000": 540.54,
-      "per_10000": 5405.4,
+      "per_1000": 49.38,
+      "per_10000": 493.8,
       "cospa_score": 1.19,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3272308",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 男鹿市 「産直ごはん」 秋田県産米パックごはん180g×48個米保存食ご飯|23_aks-014801",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 16400,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3272308.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3272308",
+      "review_average": 4.36,
+      "review_count": 64,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 8640.0
+      },
+      "per_1000": 526.83,
+      "per_10000": 5268.3,
+      "cospa_score": 1.18,
       "is_sample": false
     },
     {
@@ -4101,6 +4170,52 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-sf_1104733",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 酒田市 【令和8年産】無洗米　特別栽培米つや姫　精米5kg×2袋",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 19000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1104733.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1104733",
+      "review_average": 4.56,
+      "review_count": 34,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 526.32,
+      "per_10000": 5263.2,
+      "cospa_score": 1.18,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1138058",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 村山市 新米 令和8年産 はえぬき 無洗米 10kg",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 19000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1138058.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1138058",
+      "review_average": 4.49,
+      "review_count": 74,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 526.32,
+      "per_10000": 5263.2,
+      "cospa_score": 1.18,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-yaoyorozu-store_2023080902",
       "source": "yahoo",
       "category": "meat",
@@ -4110,8 +4225,8 @@
       "price": 3750,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fyaoyorozu-store%2F2023080902.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/yaoyorozu-store_2023080902",
-      "review_average": 4.3,
-      "review_count": 64,
+      "review_average": 4.31,
+      "review_count": 65,
       "in_stock": true,
       "amount": {
         "kind": "weight",
@@ -4143,75 +4258,6 @@
       },
       "per_1000": 7.2,
       "per_10000": 72.0,
-      "cospa_score": 1.16,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_3272308",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 男鹿市 「産直ごはん」 秋田県産米パックごはん180g×48個米保存食ご飯|23_aks-014801",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 16400,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3272308.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3272308",
-      "review_average": 4.36,
-      "review_count": 64,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 8640.0
-      },
-      "per_1000": 526.83,
-      "per_10000": 5268.3,
-      "cospa_score": 1.16,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1104733",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 酒田市 【令和8年産】無洗米　特別栽培米つや姫　精米5kg×2袋",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 19000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1104733.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1104733",
-      "review_average": 4.56,
-      "review_count": 34,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 526.32,
-      "per_10000": 5263.2,
-      "cospa_score": 1.16,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1138058",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 村山市 新米 令和8年産 はえぬき 無洗米 10kg",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 19000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1138058.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1138058",
-      "review_average": 4.49,
-      "review_count": 74,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 526.32,
-      "per_10000": 5263.2,
       "cospa_score": 1.16,
       "is_sample": false
     },
@@ -4340,8 +4386,8 @@
       "price": 15000,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3282114.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3282114",
-      "review_average": 4.62,
-      "review_count": 93,
+      "review_average": 4.63,
+      "review_count": 94,
       "in_stock": true,
       "amount": {
         "kind": "count",
@@ -4396,6 +4442,29 @@
       },
       "per_1000": 7.11,
       "per_10000": 71.1,
+      "cospa_score": 1.15,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3187451",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 滝川市 [R8年産]特A 北海道滝川産 ゆめぴりか無洗米 10kg 単一米 新米 お米マイスター",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 19500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3187451.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3187451",
+      "review_average": 4.72,
+      "review_count": 25,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 512.82,
+      "per_10000": 5128.2,
       "cospa_score": 1.15,
       "is_sample": false
     },
@@ -4561,26 +4630,26 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_3187451",
+      "id": "yahoo-furunavi_312967",
       "source": "yahoo",
       "category": "rice",
-      "name": "ふるさと納税 滝川市 [R8年産]特A 北海道滝川産 ゆめぴりか無洗米 10kg 単一米 新米 お米マイスター",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 19500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3187451.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3187451",
-      "review_average": 4.72,
-      "review_count": 25,
+      "name": "ふるさと納税 令和8年産 新米 北海道 秩父別町産 無洗米ななつぼし(10kg)【R8SB2】 北海道秩父別町",
+      "municipality": "北海道秩父別町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 20000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F312967.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_312967",
+      "review_average": 4.17,
+      "review_count": 24,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
         "value": 10000.0
       },
-      "per_1000": 512.82,
-      "per_10000": 5128.2,
-      "cospa_score": 1.13,
+      "per_1000": 500.0,
+      "per_10000": 5000.0,
+      "cospa_score": 1.12,
       "is_sample": false
     },
     {
@@ -4603,6 +4672,52 @@
       },
       "per_1000": 6.92,
       "per_10000": 69.2,
+      "cospa_score": 1.12,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1006486",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 弥彦村 令和8年産特別栽培米コシヒカリ 伊彌彦米 10kg(5kg×2袋)新潟県産 精米 弥彦村",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 20000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1006486.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1006486",
+      "review_average": 4.72,
+      "review_count": 130,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 500.0,
+      "per_10000": 5000.0,
+      "cospa_score": 1.12,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1080822",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 若狭町 【令和8年産】福井県若狭町コシヒカリ(1等米)10kg",
+      "municipality": "福井県若狭町",
+      "shop": "さとふる",
+      "price": 20000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1080822.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1080822",
+      "review_average": 4.71,
+      "review_count": 24,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 500.0,
+      "per_10000": 5000.0,
       "cospa_score": 1.12,
       "is_sample": false
     },
@@ -4702,7 +4817,7 @@
       "id": "yahoo-y-furusato_3121420",
       "source": "yahoo",
       "category": "fruit",
-      "name": "ふるさと納税 福智町 【年内発送】どっちのハンバーグ!?デミグラスソース20個セット",
+      "name": "ふるさと納税 福智町 どっちのハンバーグ!?デミグラスソース20個セット",
       "municipality": "",
       "shop": "Yahoo!ふるさと納税",
       "price": 12000,
@@ -4719,75 +4834,6 @@
       "per_1000": 1.67,
       "per_10000": 16.7,
       "cospa_score": 1.11,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_312967",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 令和8年産 新米 北海道 秩父別町産 無洗米ななつぼし(10kg)【R8SB2】 北海道秩父別町",
-      "municipality": "北海道秩父別町",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F312967.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_312967",
-      "review_average": 4.17,
-      "review_count": 24,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 500.0,
-      "per_10000": 5000.0,
-      "cospa_score": 1.1,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1006486",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 弥彦村 令和8年産特別栽培米コシヒカリ 伊彌彦米 10kg(5kg×2袋)新潟県産 精米 弥彦村",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1006486.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1006486",
-      "review_average": 4.72,
-      "review_count": 130,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 500.0,
-      "per_10000": 5000.0,
-      "cospa_score": 1.1,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1080822",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 若狭町 【令和8年産】福井県若狭町コシヒカリ(1等米)10kg",
-      "municipality": "福井県若狭町",
-      "shop": "さとふる",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1080822.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1080822",
-      "review_average": 4.71,
-      "review_count": 24,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 500.0,
-      "per_10000": 5000.0,
-      "cospa_score": 1.1,
       "is_sample": false
     },
     {
@@ -4811,6 +4857,52 @@
       "per_1000": 171.43,
       "per_10000": 1714.3,
       "cospa_score": 1.08,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3141576",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ななつぼし(10kg)【R8SB2】",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 21000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3141576.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3141576",
+      "review_average": 4.12,
+      "review_count": 43,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 476.19,
+      "per_10000": 4761.9,
+      "cospa_score": 1.07,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3057962",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ななつぼし定期便40kg(隔月発送)【R8UB-20】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 84000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057962.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057962",
+      "review_average": 4.49,
+      "review_count": 76,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 40000.0
+      },
+      "per_1000": 476.19,
+      "per_10000": 4761.9,
+      "cospa_score": 1.07,
       "is_sample": false
     },
     {
@@ -4860,29 +4952,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_3141576",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ななつぼし(10kg)【R8SB2】",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 21000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3141576.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3141576",
-      "review_average": 4.12,
-      "review_count": 43,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 476.19,
-      "per_10000": 4761.9,
-      "cospa_score": 1.05,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_1221860",
       "source": "yahoo",
       "category": "meat",
@@ -4902,29 +4971,6 @@
       },
       "per_1000": 166.67,
       "per_10000": 1666.7,
-      "cospa_score": 1.05,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3057962",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ななつぼし定期便40kg(隔月発送)【R8UB-20】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 84000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057962.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057962",
-      "review_average": 4.49,
-      "review_count": 76,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 40000.0
-      },
-      "per_1000": 476.19,
-      "per_10000": 4761.9,
       "cospa_score": 1.05,
       "is_sample": false
     },
@@ -4985,7 +5031,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3098052.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3098052",
       "review_average": 4.28,
-      "review_count": 259,
+      "review_count": 260,
       "in_stock": true,
       "amount": {
         "kind": "count",
@@ -4994,6 +5040,29 @@
       },
       "per_1000": 6.4,
       "per_10000": 64.0,
+      "cospa_score": 1.03,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3272307",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 男鹿市 「産直ごはん」 秋田県産米パックごはん180g×24個米保存食ご飯|23_aks-012401",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 9400,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3272307.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3272307",
+      "review_average": 4.11,
+      "review_count": 9,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 4320.0
+      },
+      "per_1000": 459.57,
+      "per_10000": 4595.7,
       "cospa_score": 1.03,
       "is_sample": false
     },
@@ -5067,6 +5136,52 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_3057935",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ゆめぴりか(10kg)【R8SC2】",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 22000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3057935.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3057935",
+      "review_average": 3.84,
+      "review_count": 43,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 454.55,
+      "per_10000": 4545.5,
+      "cospa_score": 1.02,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1320226",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 東川町 【R8年産】ななつぼし無洗米10kg(5kg×2袋) 1月下旬発送【n010-002-01g】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 22000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1320226.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1320226",
+      "review_average": 4.61,
+      "review_count": 85,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 454.55,
+      "per_10000": 4545.5,
+      "cospa_score": 1.02,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_3000274",
       "source": "yahoo",
       "category": "seafood",
@@ -5090,26 +5205,49 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_47536",
+      "id": "yahoo-y-sf_3057935",
       "source": "yahoo",
-      "category": "seafood",
-      "name": "ふるさと納税 エンペラーサーモン 800g_T019-1863-2701 北海道白糠町",
-      "municipality": "北海道白糠町",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 19000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F47536.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_47536",
-      "review_average": 4.66,
-      "review_count": 361,
+      "category": "rice",
+      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ゆめぴりか(10kg)【R8SC2】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 22000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057935.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057935",
+      "review_average": 4.48,
+      "review_count": 46,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 800.0
+        "value": 10000.0
       },
-      "per_1000": 42.11,
-      "per_10000": 421.1,
-      "cospa_score": 1.01,
+      "per_1000": 454.55,
+      "per_10000": 4545.5,
+      "cospa_score": 1.02,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3057957",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ゆめぴりか定期便40kg(隔月発送)【R8UC-20】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 88000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057957.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057957",
+      "review_average": 4.57,
+      "review_count": 42,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 40000.0
+      },
+      "per_1000": 454.55,
+      "per_10000": 4545.5,
+      "cospa_score": 1.02,
       "is_sample": false
     },
     {
@@ -5132,52 +5270,6 @@
       },
       "per_1000": 42.11,
       "per_10000": 421.1,
-      "cospa_score": 1.01,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_1623930",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 さくら市 栃木県産とちあいか250~270g×4パック【2027年1月下旬発送開始】栃木県共通返礼品・栃木県産",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 8900,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1623930.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1623930",
-      "review_average": 4.11,
-      "review_count": 28,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1080.0
-      },
-      "per_1000": 121.35,
-      "per_10000": 1213.5,
-      "cospa_score": 1.01,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_3272307",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 男鹿市 「産直ごはん」 秋田県産米パックごはん180g×24個米保存食ご飯|23_aks-012401",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 9400,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3272307.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3272307",
-      "review_average": 4.11,
-      "review_count": 9,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 4320.0
-      },
-      "per_1000": 459.57,
-      "per_10000": 4595.7,
       "cospa_score": 1.01,
       "is_sample": false
     },
@@ -5366,6 +5458,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_1623930",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 さくら市 栃木県産とちあいか250~270g×4パック【2027年1月下旬発送開始】栃木県共通返礼品・栃木県産",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 8900,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1623930.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1623930",
+      "review_average": 4.11,
+      "review_count": 28,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1080.0
+      },
+      "per_1000": 121.35,
+      "per_10000": 1213.5,
+      "cospa_score": 1.0,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-furusato_1630084",
       "source": "yahoo",
       "category": "daily",
@@ -5435,29 +5550,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_3057935",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ゆめぴりか(10kg)【R8SC2】",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 22000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3057935.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3057935",
-      "review_average": 3.84,
-      "review_count": 43,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 454.55,
-      "per_10000": 4545.5,
-      "cospa_score": 1.0,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-furusato_3091745",
       "source": "yahoo",
       "category": "daily",
@@ -5468,7 +5560,7 @@
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3091745.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3091745",
       "review_average": 4.72,
-      "review_count": 528,
+      "review_count": 530,
       "in_stock": true,
       "amount": {
         "kind": "count",
@@ -5711,29 +5803,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1320226",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 東川町 【R8年産】ななつぼし無洗米10kg(5kg×2袋) 1月下旬発送【n010-002-01g】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 22000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1320226.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1320226",
-      "review_average": 4.61,
-      "review_count": 85,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 454.55,
-      "per_10000": 4545.5,
-      "cospa_score": 1.0,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_3013355",
       "source": "yahoo",
       "category": "meat",
@@ -5776,52 +5845,6 @@
       },
       "per_1000": 2.79,
       "per_10000": 27.9,
-      "cospa_score": 1.0,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3057935",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ゆめぴりか(10kg)【R8SC2】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 22000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057935.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057935",
-      "review_average": 4.48,
-      "review_count": 46,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 454.55,
-      "per_10000": 4545.5,
-      "cospa_score": 1.0,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3057957",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ゆめぴりか定期便40kg(隔月発送)【R8UC-20】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 88000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057957.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057957",
-      "review_average": 4.57,
-      "review_count": 42,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 40000.0
-      },
-      "per_1000": 454.55,
-      "per_10000": 4545.5,
       "cospa_score": 1.0,
       "is_sample": false
     },
@@ -5941,6 +5964,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-sf_1465633",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 遠賀町 【先行受付2027年2月より順次発送】福岡県産 あまおう 約250〜270g×4パック",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 9000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1465633.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1465633",
+      "review_average": 3.41,
+      "review_count": 27,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1080.0
+      },
+      "per_1000": 120.0,
+      "per_10000": 1200.0,
+      "cospa_score": 0.99,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-furunavi_177509",
       "source": "yahoo",
       "category": "seafood",
@@ -5960,6 +6006,29 @@
       },
       "per_1000": 0.21,
       "per_10000": 2.1,
+      "cospa_score": 0.98,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_1394170",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 養父市 令和8年産【新米受付開始】2026年9月以降発送【蛇紋岩ブランド　別格米10kg】",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 23000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1394170.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1394170",
+      "review_average": 4.74,
+      "review_count": 46,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 434.78,
+      "per_10000": 4347.8,
       "cospa_score": 0.98,
       "is_sample": false
     },
@@ -6010,26 +6079,26 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1394170",
+      "id": "yahoo-y-sf_3155009",
       "source": "yahoo",
       "category": "rice",
-      "name": "ふるさと納税 養父市 令和8年産【新米受付開始】2026年9月以降発送【蛇紋岩ブランド　別格米10kg】",
+      "name": "ふるさと納税 仙北市 あきたこまち パックご飯 200g×40個【特A産地】秋田県産|02_jpr-010801",
       "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 23000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1394170.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1394170",
-      "review_average": 4.74,
-      "review_count": 46,
+      "shop": "さとふる",
+      "price": 18500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3155009.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3155009",
+      "review_average": 4.63,
+      "review_count": 32,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 10000.0
+        "value": 8000.0
       },
-      "per_1000": 434.78,
-      "per_10000": 4347.8,
-      "cospa_score": 0.96,
+      "per_1000": 432.43,
+      "per_10000": 4324.3,
+      "cospa_score": 0.97,
       "is_sample": false
     },
     {
@@ -6052,29 +6121,6 @@
       },
       "per_1000": 3.0,
       "per_10000": 30.0,
-      "cospa_score": 0.95,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3155009",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 仙北市 あきたこまち パックご飯 200g×40個【特A産地】秋田県産|02_jpr-010801",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 18500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3155009.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3155009",
-      "review_average": 4.63,
-      "review_count": 32,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 8000.0
-      },
-      "per_1000": 432.43,
-      "per_10000": 4324.3,
       "cospa_score": 0.95,
       "is_sample": false
     },
@@ -6111,8 +6157,8 @@
       "price": 18000,
       "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1043715.html",
       "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1043715",
-      "review_average": 4.66,
-      "review_count": 329,
+      "review_average": 4.65,
+      "review_count": 332,
       "in_stock": true,
       "amount": {
         "kind": "count",
@@ -6144,6 +6190,52 @@
       },
       "per_1000": 1.11,
       "per_10000": 11.1,
+      "cospa_score": 0.94,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1296662",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 深川市 【令和8年産・先行予約】北海道深川産ふっくりんこ10kg(5kg×2袋)(普通精米) 新米 お米",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 24000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1296662.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1296662",
+      "review_average": 4.24,
+      "review_count": 101,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 416.67,
+      "per_10000": 4166.7,
+      "cospa_score": 0.94,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1320248",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 東川町 【R8年産】ゆめぴりか無洗米10kg(5kg×2袋) 1月下旬発送【y010-002-01g】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 24000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1320248.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1320248",
+      "review_average": 4.9,
+      "review_count": 39,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 416.67,
+      "per_10000": 4166.7,
       "cospa_score": 0.94,
       "is_sample": false
     },
@@ -6286,29 +6378,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1320248",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 東川町 【R8年産】ゆめぴりか無洗米10kg(5kg×2袋) 1月下旬発送【y010-002-01g】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 24000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1320248.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1320248",
-      "review_average": 4.9,
-      "review_count": 39,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 416.67,
-      "per_10000": 4166.7,
-      "cospa_score": 0.92,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_1078903",
       "source": "yahoo",
       "category": "fruit",
@@ -6397,29 +6466,6 @@
       },
       "per_1000": 109.09,
       "per_10000": 1090.9,
-      "cospa_score": 0.9,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_1418979",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 津山市 【クリスマスまで限定数量】星乃 シャインマスカット 1.3kg以上 2房 岡山県産 ぶどう",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 12000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1418979.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1418979",
-      "review_average": 4.28,
-      "review_count": 105,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1300.0
-      },
-      "per_1000": 108.33,
-      "per_10000": 1083.3,
       "cospa_score": 0.9,
       "is_sample": false
     },
@@ -6516,6 +6562,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_1418979",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 津山市 【クリスマスまで限定数量】星乃 シャインマスカット 1.3kg以上 2房 岡山県産 ぶどう",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 12000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1418979.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1418979",
+      "review_average": 4.28,
+      "review_count": 106,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1300.0
+      },
+      "per_1000": 108.33,
+      "per_10000": 1083.3,
+      "cospa_score": 0.89,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-furusato_3150577",
       "source": "yahoo",
       "category": "seafood",
@@ -6562,6 +6631,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_1297128",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 鶴岡市 あったかご飯・あつみの米パックライス(180g×24P)　【K-830】",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 11000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1297128.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1297128",
+      "review_average": 5.0,
+      "review_count": 6,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 4320.0
+      },
+      "per_1000": 392.73,
+      "per_10000": 3927.3,
+      "cospa_score": 0.88,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_1220425",
       "source": "yahoo",
       "category": "meat",
@@ -6581,6 +6673,29 @@
       },
       "per_1000": 140.0,
       "per_10000": 1400.0,
+      "cospa_score": 0.88,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1297128",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 鶴岡市 あったかご飯・あつみの米パックライス(180g×24P)　【K-830】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 11000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1297128.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1297128",
+      "review_average": 4.78,
+      "review_count": 9,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 4320.0
+      },
+      "per_1000": 392.73,
+      "per_10000": 3927.3,
       "cospa_score": 0.88,
       "is_sample": false
     },
@@ -6677,29 +6792,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1297128",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 鶴岡市 あったかご飯・あつみの米パックライス(180g×24P)　【K-830】",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 11000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1297128.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1297128",
-      "review_average": 5.0,
-      "review_count": 6,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 4320.0
-      },
-      "per_1000": 392.73,
-      "per_10000": 3927.3,
-      "cospa_score": 0.86,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_1240024",
       "source": "yahoo",
       "category": "seafood",
@@ -6719,29 +6811,6 @@
       },
       "per_1000": 35.71,
       "per_10000": 357.1,
-      "cospa_score": 0.86,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1297128",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 鶴岡市 あったかご飯・あつみの米パックライス(180g×24P)　【K-830】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 11000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1297128.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1297128",
-      "review_average": 4.78,
-      "review_count": 9,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 4320.0
-      },
-      "per_1000": 392.73,
-      "per_10000": 3927.3,
       "cospa_score": 0.86,
       "is_sample": false
     },
@@ -6815,6 +6884,121 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-sf_1034324",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米 魚沼市 【令和8年産】【無洗米】　お米マイスター厳選　魚沼産コシヒカリ100%　6kg(3kg×2袋)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 16000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1034324.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1034324",
+      "review_average": 4.71,
+      "review_count": 401,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 6000.0
+      },
+      "per_1000": 375.0,
+      "per_10000": 3750.0,
+      "cospa_score": 0.84,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1034325",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 魚沼市 【令和8年産】【無洗米】　お米マイスター厳選　魚沼産コシヒカリ　合計9kg(3kg×3袋)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 24000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1034325.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1034325",
+      "review_average": 4.7,
+      "review_count": 43,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 9000.0
+      },
+      "per_1000": 375.0,
+      "per_10000": 3750.0,
+      "cospa_score": 0.84,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1234769",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米 魚沼市 【令和8年産】【おいしい無洗米】お米マイスター厳選　魚沼産コシヒカリ100%　3kg",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 8000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1234769.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1234769",
+      "review_average": 4.77,
+      "review_count": 170,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3000.0
+      },
+      "per_1000": 375.0,
+      "per_10000": 3750.0,
+      "cospa_score": 0.84,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1236729",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 魚沼市 令和8年産【無洗米】「米食味鑑定士　厳選」魚沼産コシヒカリ　3kg",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 8000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1236729.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1236729",
+      "review_average": 4.72,
+      "review_count": 40,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3000.0
+      },
+      "per_1000": 375.0,
+      "per_10000": 3750.0,
+      "cospa_score": 0.84,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1236730",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 魚沼市 令和8年産【無洗米】「米食味鑑定士　厳選」魚沼産コシヒカリ　6kg(3kg×2袋)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 16000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1236730.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1236730",
+      "review_average": 4.86,
+      "review_count": 35,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 6000.0
+      },
+      "per_1000": 375.0,
+      "per_10000": 3750.0,
+      "cospa_score": 0.84,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_3089783",
       "source": "yahoo",
       "category": "meat",
@@ -6884,94 +7068,25 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_260626",
+      "id": "yahoo-furunavi_534396",
       "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 シャインマスカット 【ふるなび限定】【2027年発送 先行予約】 山梨県産 シャインマスカット 2kg(3〜5房) フルーツ FN-Limited.. 山梨県富士吉田市",
-      "municipality": "山梨県富士吉田市",
+      "category": "rice",
+      "name": "ふるさと納税 米 白米 パックご飯 200g×24個《特A産地》秋田県 仙北市産 あきたこまち パックごはん【 パックご飯 パックライス ご飯 ご飯.. 秋田県仙北市",
+      "municipality": "秋田県仙北市",
       "shop": "ふるなび(ふるさと納税)",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F260626.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_260626",
-      "review_average": 4.43,
-      "review_count": 91,
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F534396.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_534396",
+      "review_average": 4.67,
+      "review_count": 6,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 2000.0
+        "value": 4800.0
       },
-      "per_1000": 100.0,
-      "per_10000": 1000.0,
-      "cospa_score": 0.83,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_1544089",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 山梨市 【2027年(来年)発送　先行受付】【訳あり】 池田青果のシャインマスカット2房〜3房　1kg",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 10000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1544089.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1544089",
-      "review_average": 4.74,
-      "review_count": 221,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1000.0
-      },
-      "per_1000": 100.0,
-      "per_10000": 1000.0,
-      "cospa_score": 0.83,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_1778111",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 高山村 【2027年発送 先行受付】長野県産 ナガノパープルとシャインマスカット 計1.1kg(2房〜3房)",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 11000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1778111.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1778111",
-      "review_average": 4.69,
-      "review_count": 124,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1100.0
-      },
-      "per_1000": 100.0,
-      "per_10000": 1000.0,
-      "cospa_score": 0.83,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1094214",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 宇美町 ★いちごランキング1位★【さとふる限定】『春あまおう』5パック(1.2kg以上)【先行受付】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 12000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1094214.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1094214",
-      "review_average": 4.15,
-      "review_count": 136,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1200.0
-      },
-      "per_1000": 100.0,
-      "per_10000": 1000.0,
+      "per_1000": 369.23,
+      "per_10000": 3692.3,
       "cospa_score": 0.83,
       "is_sample": false
     },
@@ -6999,29 +7114,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1257708",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 紀の川市 【産直】冷凍いちご　まりひめ　和歌山県紀の川市　500g×2",
-      "municipality": "和歌山県紀の川市",
-      "shop": "さとふる",
-      "price": 10000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1257708.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1257708",
-      "review_average": 4.17,
-      "review_count": 53,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1000.0
-      },
-      "per_1000": 100.0,
-      "per_10000": 1000.0,
-      "cospa_score": 0.83,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_3011754",
       "source": "yahoo",
       "category": "daily",
@@ -7042,6 +7134,52 @@
       "per_1000": 2.62,
       "per_10000": 26.2,
       "cospa_score": 0.83,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3095536",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 仙北市 あきたこまち パックご飯 200g×24個【特A産地】秋田県産|02_jpr-010501",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3095536.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3095536",
+      "review_average": 4.35,
+      "review_count": 20,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 4800.0
+      },
+      "per_1000": 369.23,
+      "per_10000": 3692.3,
+      "cospa_score": 0.83,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_260626",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 シャインマスカット 【ふるなび限定】【2027年発送 先行予約】 山梨県産 シャインマスカット 2kg(3〜5房) フルーツ FN-Limited.. 山梨県富士吉田市",
+      "municipality": "山梨県富士吉田市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 20000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F260626.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_260626",
+      "review_average": 4.43,
+      "review_count": 91,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 2000.0
+      },
+      "per_1000": 100.0,
+      "per_10000": 1000.0,
+      "cospa_score": 0.82,
       "is_sample": false
     },
     {
@@ -7068,48 +7206,71 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1034324",
+      "id": "yahoo-y-furusato_1544089",
       "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 魚沼市 【令和8年産】【無洗米】　お米マイスター厳選　魚沼産コシヒカリ100%　6kg(3kg×2袋)",
+      "category": "fruit",
+      "name": "ふるさと納税 山梨市 【2027年(来年)発送　先行受付】【訳あり】 池田青果のシャインマスカット2房〜3房　1kg",
       "municipality": "",
-      "shop": "さとふる",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1034324.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1034324",
-      "review_average": 4.71,
-      "review_count": 401,
+      "shop": "Yahoo!ふるさと納税",
+      "price": 10000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1544089.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1544089",
+      "review_average": 4.74,
+      "review_count": 222,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 6000.0
+        "value": 1000.0
       },
-      "per_1000": 375.0,
-      "per_10000": 3750.0,
+      "per_1000": 100.0,
+      "per_10000": 1000.0,
       "cospa_score": 0.82,
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1034325",
+      "id": "yahoo-y-furusato_1778111",
       "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 魚沼市 【令和8年産】【無洗米】　お米マイスター厳選　魚沼産コシヒカリ　合計9kg(3kg×3袋)",
+      "category": "fruit",
+      "name": "ふるさと納税 高山村 【2027年発送 先行受付】長野県産 ナガノパープルとシャインマスカット 計1.1kg(2房〜3房)",
       "municipality": "",
-      "shop": "さとふる",
-      "price": 24000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1034325.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1034325",
-      "review_average": 4.7,
-      "review_count": 43,
+      "shop": "Yahoo!ふるさと納税",
+      "price": 11000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1778111.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1778111",
+      "review_average": 4.69,
+      "review_count": 124,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 9000.0
+        "value": 1100.0
       },
-      "per_1000": 375.0,
-      "per_10000": 3750.0,
+      "per_1000": 100.0,
+      "per_10000": 1000.0,
+      "cospa_score": 0.82,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1094214",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 宇美町 ★いちごランキング1位★【さとふる限定】『春あまおう』5パック(1.2kg以上)【先行受付】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 12000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1094214.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1094214",
+      "review_average": 4.15,
+      "review_count": 136,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1200.0
+      },
+      "per_1000": 100.0,
+      "per_10000": 1000.0,
       "cospa_score": 0.82,
       "is_sample": false
     },
@@ -7137,95 +7298,26 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1234769",
+      "id": "yahoo-y-sf_1257708",
       "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 魚沼市 【令和8年産】【おいしい無洗米】お米マイスター厳選　魚沼産コシヒカリ100%　3kg",
-      "municipality": "",
+      "category": "fruit",
+      "name": "ふるさと納税 紀の川市 【産直】冷凍いちご　まりひめ　和歌山県紀の川市　500g×2",
+      "municipality": "和歌山県紀の川市",
       "shop": "さとふる",
-      "price": 8000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1234769.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1234769",
-      "review_average": 4.77,
-      "review_count": 170,
+      "price": 10000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1257708.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1257708",
+      "review_average": 4.17,
+      "review_count": 53,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 3000.0
+        "value": 1000.0
       },
-      "per_1000": 375.0,
-      "per_10000": 3750.0,
+      "per_1000": 100.0,
+      "per_10000": 1000.0,
       "cospa_score": 0.82,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1236729",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 魚沼市 令和8年産【無洗米】「米食味鑑定士　厳選」魚沼産コシヒカリ　3kg",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 8000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1236729.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1236729",
-      "review_average": 4.72,
-      "review_count": 40,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 3000.0
-      },
-      "per_1000": 375.0,
-      "per_10000": 3750.0,
-      "cospa_score": 0.82,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1236730",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 魚沼市 令和8年産【無洗米】「米食味鑑定士　厳選」魚沼産コシヒカリ　6kg(3kg×2袋)",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1236730.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1236730",
-      "review_average": 4.86,
-      "review_count": 35,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 6000.0
-      },
-      "per_1000": 375.0,
-      "per_10000": 3750.0,
-      "cospa_score": 0.82,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_534396",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 白米 パックご飯 200g×24個《特A産地》秋田県 仙北市産 あきたこまち パックごはん【 パックご飯 パックライス ご飯 ご飯.. 秋田県仙北市",
-      "municipality": "秋田県仙北市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F534396.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_534396",
-      "review_average": 4.67,
-      "review_count": 6,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 4800.0
-      },
-      "per_1000": 369.23,
-      "per_10000": 3692.3,
-      "cospa_score": 0.81,
       "is_sample": false
     },
     {
@@ -7249,75 +7341,6 @@
       "per_1000": 129.03,
       "per_10000": 1290.3,
       "cospa_score": 0.81,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3095536",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 仙北市 あきたこまち パックご飯 200g×24個【特A産地】秋田県産|02_jpr-010501",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3095536.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3095536",
-      "review_average": 4.35,
-      "review_count": 20,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 4800.0
-      },
-      "per_1000": 369.23,
-      "per_10000": 3692.3,
-      "cospa_score": 0.81,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_292645",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 新鮮産直甲州市！シャインマスカット 約1.2kg 2〜3房【2027年発送】（KSF）B12-170 シャインマスカット フルーツ 山梨県甲州市",
-      "municipality": "山梨県甲州市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 12500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F292645.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_292645",
-      "review_average": 4.36,
-      "review_count": 670,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1200.0
-      },
-      "per_1000": 96.0,
-      "per_10000": 960.0,
-      "cospa_score": 0.8,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_297054",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 【ふるなび限定】甲州市産厳選旬の大粒シャインマスカット 約1.3kg 2〜3房【2027年発送】（MG）B12-472 シャインマスカット フルー.. 山梨県甲州市",
-      "municipality": "山梨県甲州市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 13500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F297054.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_297054",
-      "review_average": 4.6,
-      "review_count": 852,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1300.0
-      },
-      "per_1000": 96.3,
-      "per_10000": 963.0,
-      "cospa_score": 0.8,
       "is_sample": false
     },
     {
@@ -7367,6 +7390,52 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-furunavi_292645",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 新鮮産直甲州市！シャインマスカット 約1.2kg 2〜3房【2027年発送】（KSF）B12-170 シャインマスカット フルーツ 山梨県甲州市",
+      "municipality": "山梨県甲州市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 12500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F292645.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_292645",
+      "review_average": 4.36,
+      "review_count": 670,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1200.0
+      },
+      "per_1000": 96.0,
+      "per_10000": 960.0,
+      "cospa_score": 0.79,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_297054",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 【ふるなび限定】甲州市産厳選旬の大粒シャインマスカット 約1.3kg 2〜3房【2027年発送】（MG）B12-472 シャインマスカット フルー.. 山梨県甲州市",
+      "municipality": "山梨県甲州市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 13500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F297054.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_297054",
+      "review_average": 4.6,
+      "review_count": 852,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1300.0
+      },
+      "per_1000": 96.3,
+      "per_10000": 963.0,
+      "cospa_score": 0.79,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_1473885",
       "source": "yahoo",
       "category": "seafood",
@@ -7390,49 +7459,26 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1391174",
+      "id": "yahoo-furunavi_20704",
       "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 山梨市 【2027年発送】【訳あり】シャインマスカット 3〜4房 1.5kg以上",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1391174.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1391174",
-      "review_average": 4.57,
-      "review_count": 67,
+      "category": "seafood",
+      "name": "ふるさと納税 【年内発送】ふるなび限定!!うなぎ蒲焼5尾(さんしょう・たれ付き)計900g以上 鰻 魚 魚介 加工品 国産 FN-Limited-SP_T026-022-f-12.. 宮崎県都農町",
+      "municipality": "宮崎県都農町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 28000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F20704.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_20704",
+      "review_average": 4.69,
+      "review_count": 166,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 1500.0
+        "value": 900.0
       },
-      "per_1000": 93.75,
-      "per_10000": 937.5,
-      "cospa_score": 0.78,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1391174",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 山梨市 【2027年発送】【訳あり】シャインマスカット 3〜4房 1.5kg以上",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1391174.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1391174",
-      "review_average": 4.56,
-      "review_count": 162,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1500.0
-      },
-      "per_1000": 93.75,
-      "per_10000": 937.5,
-      "cospa_score": 0.78,
+      "per_1000": 32.14,
+      "per_10000": 321.4,
+      "cospa_score": 0.77,
       "is_sample": false
     },
     {
@@ -7455,6 +7501,75 @@
       },
       "per_1000": 32.0,
       "per_10000": 320.0,
+      "cospa_score": 0.77,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furusatochoice_5575939",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米 宮城県 角田市  180g×40食 パックごはん 低温製法米のおいしいごはん アイリスオーヤマ アイリスフーズ 国産米 レトルト ご飯 ごはん パック…",
+      "municipality": "宮城県角田市",
+      "shop": "ふるさとチョイス",
+      "price": 21000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F5575939.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_5575939",
+      "review_average": 5.0,
+      "review_count": 5,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 7200.0
+      },
+      "per_1000": 342.86,
+      "per_10000": 3428.6,
+      "cospa_score": 0.77,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_1391174",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 山梨市 【2027年発送】【訳あり】シャインマスカット 3〜4房 1.5kg以上",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 16000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1391174.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1391174",
+      "review_average": 4.57,
+      "review_count": 67,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1500.0
+      },
+      "per_1000": 93.75,
+      "per_10000": 937.5,
+      "cospa_score": 0.77,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1391174",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 山梨市 【2027年発送】【訳あり】シャインマスカット 3〜4房 1.5kg以上",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 16000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1391174.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1391174",
+      "review_average": 4.56,
+      "review_count": 162,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1500.0
+      },
+      "per_1000": 93.75,
+      "per_10000": 937.5,
       "cospa_score": 0.77,
       "is_sample": false
     },
@@ -7597,25 +7712,25 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furusatochoice_5575939",
+      "id": "yahoo-y-furusato_1404715",
       "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 宮城県 角田市  180g×40食 パックごはん 低温製法米のおいしいごはん アイリスオーヤマ アイリスフーズ 国産米 レトルト ご飯 ごはん パック…",
-      "municipality": "宮城県角田市",
-      "shop": "ふるさとチョイス",
-      "price": 21000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F5575939.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_5575939",
-      "review_average": 5.0,
-      "review_count": 5,
+      "category": "fruit",
+      "name": "ふるさと納税 富士吉田市 【2027年発送】シャインマスカット 2〜3房 計1kg以上 厳選 山梨県産",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 11000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1404715.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1404715",
+      "review_average": 3.85,
+      "review_count": 161,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 7200.0
+        "value": 1000.0
       },
-      "per_1000": 342.86,
-      "per_10000": 3428.6,
+      "per_1000": 90.91,
+      "per_10000": 909.1,
       "cospa_score": 0.75,
       "is_sample": false
     },
@@ -7639,6 +7754,29 @@
       },
       "per_1000": 0.89,
       "per_10000": 8.9,
+      "cospa_score": 0.75,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1211835",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 田村市 【無洗米】田村産コシヒカリ5kg 【令和8年産】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 15000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1211835.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1211835",
+      "review_average": 4.55,
+      "review_count": 55,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 5000.0
+      },
+      "per_1000": 333.33,
+      "per_10000": 3333.3,
       "cospa_score": 0.75,
       "is_sample": false
     },
@@ -7689,26 +7827,49 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1300324",
+      "id": "yahoo-y-sf_1418753",
       "source": "yahoo",
-      "category": "seafood",
-      "name": "ふるさと納税 稚内市 【蟹料理に】紅ずわいがに 棒肉 ポーション 500g(ボイル済)海鮮 北海道 稚内市 国産",
-      "municipality": "北海道稚内市",
+      "category": "rice",
+      "name": "ふるさと納税 京丹後市 【令和8年産】無洗米京都・丹後コシヒカリ5kg美味しさ追求2026年産米",
+      "municipality": "",
       "shop": "さとふる",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1300324.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1300324",
-      "review_average": 4.56,
-      "review_count": 55,
+      "price": 15000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1418753.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1418753",
+      "review_average": 4.42,
+      "review_count": 50,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 500.0
+        "value": 5000.0
       },
-      "per_1000": 31.25,
-      "per_10000": 312.5,
+      "per_1000": 333.33,
+      "per_10000": 3333.3,
       "cospa_score": 0.75,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furusatochoice_5772837",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米 コシヒカリ 新潟県 長岡市 75-PG24F新潟県長岡産コシヒカリ パックご飯150g×24個（特別栽培米）",
+      "municipality": "新潟県長岡市",
+      "shop": "ふるさとチョイス",
+      "price": 11000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F5772837.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_5772837",
+      "review_average": 4.27,
+      "review_count": 15,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3600.0
+      },
+      "per_1000": 327.27,
+      "per_10000": 3272.7,
+      "cospa_score": 0.74,
       "is_sample": false
     },
     {
@@ -7761,7 +7922,7 @@
       "id": "yahoo-y-sf_1111979",
       "source": "yahoo",
       "category": "seafood",
-      "name": "ふるさと納税 うなぎ 志布志市 【さとふる限定】鹿児島県産うなぎ蒲焼名水慈鰻5尾(合計700g~800g)",
+      "name": "ふるさと納税 志布志市 【さとふる限定】鹿児島県産うなぎ蒲焼名水慈鰻5尾(合計700g~800g)",
       "municipality": "",
       "shop": "さとふる",
       "price": 23000,
@@ -7777,52 +7938,6 @@
       },
       "per_1000": 30.43,
       "per_10000": 304.3,
-      "cospa_score": 0.73,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1211835",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 田村市 【無洗米】田村産コシヒカリ5kg 【令和8年産】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1211835.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1211835",
-      "review_average": 4.55,
-      "review_count": 55,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 5000.0
-      },
-      "per_1000": 333.33,
-      "per_10000": 3333.3,
-      "cospa_score": 0.73,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1418753",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 京丹後市 【令和8年産】無洗米京都・丹後コシヒカリ5kg美味しさ追求2026年産米",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1418753.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1418753",
-      "review_average": 4.42,
-      "review_count": 50,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 5000.0
-      },
-      "per_1000": 333.33,
-      "per_10000": 3333.3,
       "cospa_score": 0.73,
       "is_sample": false
     },
@@ -7847,29 +7962,6 @@
       "per_1000": 115.38,
       "per_10000": 1153.8,
       "cospa_score": 0.73,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furusatochoice_5772837",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 コシヒカリ 新潟県 長岡市 75-PG24F新潟県長岡産コシヒカリ パックご飯150g×24個（特別栽培米）",
-      "municipality": "新潟県長岡市",
-      "shop": "ふるさとチョイス",
-      "price": 11000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F5772837.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_5772837",
-      "review_average": 4.27,
-      "review_count": 15,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 3600.0
-      },
-      "per_1000": 327.27,
-      "per_10000": 3272.7,
-      "cospa_score": 0.72,
       "is_sample": false
     },
     {
@@ -7962,6 +8054,75 @@
       "per_1000": 29.41,
       "per_10000": 294.1,
       "cospa_score": 0.71,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1034321",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 魚沼市 【令和8年産】雪室貯蔵米【無洗米】お米マイスター厳選1等米　魚沼産コシヒカリ100%2.5kg",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 8000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1034321.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1034321",
+      "review_average": 4.67,
+      "review_count": 39,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 2500.0
+      },
+      "per_1000": 312.5,
+      "per_10000": 3125.0,
+      "cospa_score": 0.7,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1246255",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 米 南魚沼市 新潟県 南魚沼産 コシヒカリ お米 5kg×2袋10kg 精米済み(お米の美味しい炊き方ガイド付き)",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 32000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1246255.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1246255",
+      "review_average": 4.88,
+      "review_count": 33,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 10000.0
+      },
+      "per_1000": 312.5,
+      "per_10000": 3125.0,
+      "cospa_score": 0.7,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_334606",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 a568-B 九州産辛子高菜4kg(1kg×4パック)【九州新進】姶良市 国産 九州産 たかな 漬物 漬け物 ご飯のお供 おかず おつまみ .. 鹿児島県姶良市",
+      "municipality": "鹿児島県姶良市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F334606.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_334606",
+      "review_average": 5.0,
+      "review_count": 5,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 4000.0
+      },
+      "per_1000": 307.69,
+      "per_10000": 3076.9,
+      "cospa_score": 0.69,
       "is_sample": false
     },
     {
@@ -8080,29 +8241,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-sf_1034321",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 魚沼市 【令和8年産】雪室貯蔵米【無洗米】お米マイスター厳選1等米　魚沼産コシヒカリ100%2.5kg",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 8000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1034321.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1034321",
-      "review_average": 4.67,
-      "review_count": 39,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 2500.0
-      },
-      "per_1000": 312.5,
-      "per_10000": 3125.0,
-      "cospa_score": 0.69,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_1083237",
       "source": "yahoo",
       "category": "fruit",
@@ -8122,29 +8260,6 @@
       },
       "per_1000": 83.33,
       "per_10000": 833.3,
-      "cospa_score": 0.69,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1246255",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 米 南魚沼市 新潟県 南魚沼産 コシヒカリ お米 5kg×2袋10kg 精米済み(お米の美味しい炊き方ガイド付き)",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 32000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1246255.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1246255",
-      "review_average": 4.88,
-      "review_count": 33,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 10000.0
-      },
-      "per_1000": 312.5,
-      "per_10000": 3125.0,
       "cospa_score": 0.69,
       "is_sample": false
     },
@@ -8169,52 +8284,6 @@
       "per_1000": 83.33,
       "per_10000": 833.3,
       "cospa_score": 0.69,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_227163",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 パリッとジューシー甲州市産シャインマスカット1.1kg以上【2027年発送】（TMK）B-420 シャインマスカット フルーツ 山梨県甲州市",
-      "municipality": "山梨県甲州市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 13500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F227163.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_227163",
-      "review_average": 4.3,
-      "review_count": 162,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1100.0
-      },
-      "per_1000": 81.48,
-      "per_10000": 814.8,
-      "cospa_score": 0.68,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_334606",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 a568-B 九州産辛子高菜4kg(1kg×4パック)【九州新進】姶良市 国産 九州産 たかな 漬物 漬け物 ご飯のお供 おかず おつまみ .. 鹿児島県姶良市",
-      "municipality": "鹿児島県姶良市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F334606.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_334606",
-      "review_average": 5.0,
-      "review_count": 5,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 4000.0
-      },
-      "per_1000": 307.69,
-      "per_10000": 3076.9,
-      "cospa_score": 0.68,
       "is_sample": false
     },
     {
@@ -8264,6 +8333,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-furunavi_227163",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 パリッとジューシー甲州市産シャインマスカット1.1kg以上【2027年発送】（TMK）B-420 シャインマスカット フルーツ 山梨県甲州市",
+      "municipality": "山梨県甲州市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 13500,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F227163.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_227163",
+      "review_average": 4.3,
+      "review_count": 162,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1100.0
+      },
+      "per_1000": 81.48,
+      "per_10000": 814.8,
+      "cospa_score": 0.67,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-furusato_1300284",
       "source": "yahoo",
       "category": "seafood",
@@ -8290,7 +8382,7 @@
       "id": "yahoo-y-sf_1111978",
       "source": "yahoo",
       "category": "seafood",
-      "name": "ふるさと納税 うなぎ 志布志市 【さとふる限定】鹿児島県産うなぎ蒲焼　2尾(合計280g〜320g)",
+      "name": "ふるさと納税 志布志市 【さとふる限定】鹿児島県産うなぎ蒲焼　2尾(合計280g〜320g)",
       "municipality": "",
       "shop": "さとふる",
       "price": 10000,
@@ -8494,52 +8586,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_1108669",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 山梨市 2027年(来年)発送先行受付 フルーツ王国山梨産厳選 シャインマスカット   2房 (1kg以上)",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1108669.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1108669",
-      "review_average": 4.46,
-      "review_count": 147,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1000.0
-      },
-      "per_1000": 76.92,
-      "per_10000": 769.2,
-      "cospa_score": 0.64,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_1404715",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 富士吉田市 【2027年発送】シャインマスカット 2〜3房 計1kg以上 厳選 山梨県産",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1404715.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1404715",
-      "review_average": 3.85,
-      "review_count": 161,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1000.0
-      },
-      "per_1000": 76.92,
-      "per_10000": 769.2,
-      "cospa_score": 0.64,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-furusato_1661007",
       "source": "yahoo",
       "category": "seafood",
@@ -8582,52 +8628,6 @@
       },
       "per_1000": 26.67,
       "per_10000": 266.7,
-      "cospa_score": 0.64,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1143545",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 山梨市 【 2027年発送】農林水産大臣賞受賞!!シャインマスカット 2房 1kg以上",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1143545.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1143545",
-      "review_average": 4.56,
-      "review_count": 117,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1000.0
-      },
-      "per_1000": 76.92,
-      "per_10000": 769.2,
-      "cospa_score": 0.64,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_1227218",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 山梨市 【2027年発送】シャインマスカット2房 (計1kg程度) 生産者直送 ! 山梨市万力産",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 13000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1227218.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1227218",
-      "review_average": 4.3,
-      "review_count": 375,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1000.0
-      },
-      "per_1000": 76.92,
-      "per_10000": 769.2,
       "cospa_score": 0.64,
       "is_sample": false
     },
@@ -8678,6 +8678,98 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-furusatochoice_6150426",
+      "source": "yahoo",
+      "category": "meat",
+      "name": "ふるさと納税 牛肉 タン 大阪府 泉佐野市  年内発送 12／20迄 牛たん 1.5kg（250g×6P） 1位獲得 小分け 成型 牛タン ぎゅうたん 牛肉 焼肉 にく niku BBQ 薄…",
+      "municipality": "大阪府泉佐野市",
+      "shop": "ふるさとチョイス",
+      "price": 15000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F6150426.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_6150426",
+      "review_average": 4.43,
+      "review_count": 54,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1500.0
+      },
+      "per_1000": 100.0,
+      "per_10000": 1000.0,
+      "cospa_score": 0.63,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_1108669",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 山梨市 2027年(来年)発送先行受付 フルーツ王国山梨産厳選 シャインマスカット   2房 (1kg以上)",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1108669.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1108669",
+      "review_average": 4.46,
+      "review_count": 147,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1000.0
+      },
+      "per_1000": 76.92,
+      "per_10000": 769.2,
+      "cospa_score": 0.63,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1143545",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 山梨市 【 2027年発送】農林水産大臣賞受賞!!シャインマスカット 2房 1kg以上",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1143545.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1143545",
+      "review_average": 4.56,
+      "review_count": 117,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1000.0
+      },
+      "per_1000": 76.92,
+      "per_10000": 769.2,
+      "cospa_score": 0.63,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_1227218",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 山梨市 【2027年発送】シャインマスカット2房 (計1kg程度) 生産者直送 ! 山梨市万力産",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F1227218.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_1227218",
+      "review_average": 4.3,
+      "review_count": 375,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1000.0
+      },
+      "per_1000": 76.92,
+      "per_10000": 769.2,
+      "cospa_score": 0.63,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_1264252",
       "source": "yahoo",
       "category": "fruit",
@@ -8697,7 +8789,7 @@
       },
       "per_1000": 76.92,
       "per_10000": 769.2,
-      "cospa_score": 0.64,
+      "cospa_score": 0.63,
       "is_sample": false
     },
     {
@@ -8720,29 +8812,6 @@
       },
       "per_1000": 76.92,
       "per_10000": 769.2,
-      "cospa_score": 0.64,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furusatochoice_6150426",
-      "source": "yahoo",
-      "category": "meat",
-      "name": "ふるさと納税 牛肉 タン 大阪府 泉佐野市  年内発送 12／20迄 牛たん 1.5kg（250g×6P） 1位獲得 小分け 成型 牛タン ぎゅうたん 牛肉 焼肉 にく niku BBQ 薄…",
-      "municipality": "大阪府泉佐野市",
-      "shop": "ふるさとチョイス",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F6150426.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_6150426",
-      "review_average": 4.43,
-      "review_count": 54,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1500.0
-      },
-      "per_1000": 100.0,
-      "per_10000": 1000.0,
       "cospa_score": 0.63,
       "is_sample": false
     },
@@ -8839,29 +8908,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-y-furusato_3192945",
-      "source": "yahoo",
-      "category": "seafood",
-      "name": "ふるさと納税 境町 国産 うなぎ 蒲焼き 境町秘伝のタレ 4度焼きあげ 2尾 計300g以上 簡易包装 タレ 山椒 付き",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 12000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3192945.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3192945",
-      "review_average": 4.66,
-      "review_count": 61,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 300.0
-      },
-      "per_1000": 25.0,
-      "per_10000": 250.0,
-      "cospa_score": 0.6,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_1120303",
       "source": "yahoo",
       "category": "meat",
@@ -8931,29 +8977,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_635200",
-      "source": "yahoo",
-      "category": "daily",
-      "name": "ふるさと納税 【和歌山工場製造】アタックZERO つめかえ用 1070g×9袋【ご家庭用】【KAO20】洗剤・洗濯洗剤 和歌山県和歌山市",
-      "municipality": "和歌山県和歌山市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 42000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F635200.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_635200",
-      "review_average": 4.66,
-      "review_count": 29,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 9630.0
-      },
-      "per_1000": 229.29,
-      "per_10000": 2292.9,
-      "cospa_score": 0.59,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_3034518",
       "source": "yahoo",
       "category": "meat",
@@ -8974,6 +8997,29 @@
       "per_1000": 93.75,
       "per_10000": 937.5,
       "cospa_score": 0.59,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_169761",
+      "source": "yahoo",
+      "category": "daily",
+      "name": "ふるさと納税 エリエール トイレット ティシュー 消臭＋ ダブル 計72ロール  北海道赤平市",
+      "municipality": "北海道赤平市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 20000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F169761.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_169761",
+      "review_average": 4.74,
+      "review_count": 31,
+      "in_stock": true,
+      "amount": {
+        "kind": "count",
+        "unit": "ロール",
+        "value": 72
+      },
+      "per_1000": 3.6,
+      "per_10000": 36.0,
+      "cospa_score": 0.58,
       "is_sample": false
     },
     {
@@ -9069,75 +9115,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_150611",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 AI117.旬を急速冷凍した濃厚な牡蠣（１．３ｋｇ）．バラ凍結．国産【北海道・沖縄・離島へ配送不可】 福岡県新宮町",
-      "municipality": "福岡県新宮町",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 19000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F150611.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_150611",
-      "review_average": 4.62,
-      "review_count": 156,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 1300.0
-      },
-      "per_1000": 68.42,
-      "per_10000": 684.2,
-      "cospa_score": 0.57,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_703413",
-      "source": "yahoo",
-      "category": "daily",
-      "name": "ふるさと納税 エリエール  i:na イーナ トイレットティシュー シングル 100巻 12ロール×6P【0095-005】トイレットペーパー 岐阜県可児市",
-      "municipality": "岐阜県可児市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 20500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F703413.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_703413",
-      "review_average": 4.83,
-      "review_count": 63,
-      "in_stock": true,
-      "amount": {
-        "kind": "count",
-        "unit": "ロール",
-        "value": 72
-      },
-      "per_1000": 3.51,
-      "per_10000": 35.1,
-      "cospa_score": 0.57,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_703414",
-      "source": "yahoo",
-      "category": "daily",
-      "name": "ふるさと納税 エリエール i:na イーナ トイレットティシュー 12Rダブル 12ロール×6パック 【0095-006】トイレットペーパー  岐阜県可児市",
-      "municipality": "岐阜県可児市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 20500,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F703414.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_703414",
-      "review_average": 4.74,
-      "review_count": 31,
-      "in_stock": true,
-      "amount": {
-        "kind": "count",
-        "unit": "ロール",
-        "value": 72
-      },
-      "per_1000": 3.51,
-      "per_10000": 35.1,
-      "cospa_score": 0.57,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-furusato_3280703",
       "source": "yahoo",
       "category": "daily",
@@ -9158,6 +9135,29 @@
       "per_1000": 3.51,
       "per_10000": 35.1,
       "cospa_score": 0.57,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_150611",
+      "source": "yahoo",
+      "category": "fruit",
+      "name": "ふるさと納税 AI117.旬を急速冷凍した濃厚な牡蠣（１．３ｋｇ）．バラ凍結．国産【北海道・沖縄・離島へ配送不可】 福岡県新宮町",
+      "municipality": "福岡県新宮町",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 19000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F150611.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_150611",
+      "review_average": 4.62,
+      "review_count": 156,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 1300.0
+      },
+      "per_1000": 68.42,
+      "per_10000": 684.2,
+      "cospa_score": 0.56,
       "is_sample": false
     },
     {
@@ -9207,29 +9207,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_187435",
-      "source": "yahoo",
-      "category": "seafood",
-      "name": "ふるさと納税 [12月20日決済分まで年内配送]浜ゆで毛がに350g前後×2尾 A-21001 北海道根室市",
-      "municipality": "北海道根室市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F187435.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_187435",
-      "review_average": 3.78,
-      "review_count": 65,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 350.0
-      },
-      "per_1000": 21.88,
-      "per_10000": 218.8,
-      "cospa_score": 0.53,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-furunavi_518477",
       "source": "yahoo",
       "category": "rice",
@@ -9249,7 +9226,30 @@
       },
       "per_1000": 242.02,
       "per_10000": 2420.2,
-      "cospa_score": 0.53,
+      "cospa_score": 0.54,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furusatochoice_4796816",
+      "source": "yahoo",
+      "category": "daily",
+      "name": "ふるさと納税 雑貨・日用品 和歌山県 和歌山市  和歌山工場製造 花王アタックZERO つめかえ用760g×5袋 ご家庭用 KAO28 ご家庭用 和歌山工場製造 洗剤 日用品…",
+      "municipality": "和歌山県和歌山市",
+      "shop": "ふるさとチョイス",
+      "price": 18000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F4796816.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_4796816",
+      "review_average": 4.89,
+      "review_count": 9,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3800.0
+      },
+      "per_1000": 211.11,
+      "per_10000": 2111.1,
+      "cospa_score": 0.54,
       "is_sample": false
     },
     {
@@ -9272,6 +9272,75 @@
       },
       "per_1000": 240.0,
       "per_10000": 2400.0,
+      "cospa_score": 0.54,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3093751",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 境町 【最短翌日5営業日以内発送】境町産こしひかり使用 国産十八雑穀ごはん パックご飯  160g×18個",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 12000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3093751.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3093751",
+      "review_average": 4.58,
+      "review_count": 26,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 2880.0
+      },
+      "per_1000": 240.0,
+      "per_10000": 2400.0,
+      "cospa_score": 0.54,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3160083",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 阿賀野市 【パックご飯】 新潟県阿賀野市産みずほの輝き 150g×24食",
+      "municipality": "新潟県阿賀野市",
+      "shop": "さとふる",
+      "price": 15000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3160083.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3160083",
+      "review_average": 4.25,
+      "review_count": 4,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3600.0
+      },
+      "per_1000": 240.0,
+      "per_10000": 2400.0,
+      "cospa_score": 0.54,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_187435",
+      "source": "yahoo",
+      "category": "seafood",
+      "name": "ふるさと納税 [12月20日決済分まで年内配送]浜ゆで毛がに350g前後×2尾 A-21001 北海道根室市",
+      "municipality": "北海道根室市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 16000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F187435.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_187435",
+      "review_average": 3.78,
+      "review_count": 65,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 350.0
+      },
+      "per_1000": 21.88,
+      "per_10000": 218.8,
       "cospa_score": 0.53,
       "is_sample": false
     },
@@ -9318,52 +9387,6 @@
       },
       "per_1000": 21.88,
       "per_10000": 218.8,
-      "cospa_score": 0.53,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3093751",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 境町 【最短翌日5営業日以内発送】境町産こしひかり使用 国産十八雑穀ごはん パックご飯  160g×18個",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 12000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3093751.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3093751",
-      "review_average": 4.58,
-      "review_count": 26,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 2880.0
-      },
-      "per_1000": 240.0,
-      "per_10000": 2400.0,
-      "cospa_score": 0.53,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3160083",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 阿賀野市 【パックご飯】 新潟県阿賀野市産みずほの輝き 150g×24食",
-      "municipality": "新潟県阿賀野市",
-      "shop": "さとふる",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3160083.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3160083",
-      "review_average": 4.25,
-      "review_count": 4,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 3600.0
-      },
-      "per_1000": 240.0,
-      "per_10000": 2400.0,
       "cospa_score": 0.53,
       "is_sample": false
     },
@@ -9460,6 +9483,75 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-y-furusato_1521172",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 三川町 まいすたぁのつや姫 パックご飯 150g×24P HM1-018",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 16000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1521172.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1521172",
+      "review_average": 5.0,
+      "review_count": 4,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3600.0
+      },
+      "per_1000": 225.0,
+      "per_10000": 2250.0,
+      "cospa_score": 0.51,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-furusato_3152504",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 碧南市 【年内発送】【玄米パックご飯】北海道産ゆめぴりか使用 150g×24個入り H074-725",
+      "municipality": "",
+      "shop": "Yahoo!ふるさと納税",
+      "price": 16000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3152504.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3152504",
+      "review_average": 4.43,
+      "review_count": 7,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 3600.0
+      },
+      "per_1000": 225.0,
+      "per_10000": 2250.0,
+      "cospa_score": 0.51,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-y-sf_3057934",
+      "source": "yahoo",
+      "category": "rice",
+      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ななつぼし5kg&amp;無洗米ゆめぴりか5kg【R8SD2】",
+      "municipality": "",
+      "shop": "さとふる",
+      "price": 22000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057934.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057934",
+      "review_average": 4.67,
+      "review_count": 42,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 5000.0
+      },
+      "per_1000": 227.27,
+      "per_10000": 2272.7,
+      "cospa_score": 0.51,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-furunavi_177417",
       "source": "yahoo",
       "category": "fruit",
@@ -9483,144 +9575,6 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_75616",
-      "source": "yahoo",
-      "category": "fruit",
-      "name": "ふるさと納税 【先行予約】いちご さがほのか 900g いちご IAA024 フルーツ 果物 佐賀県白石町",
-      "municipality": "佐賀県白石町",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F75616.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_75616",
-      "review_average": 4.33,
-      "review_count": 33,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 900.0
-      },
-      "per_1000": 60.0,
-      "per_10000": 600.0,
-      "cospa_score": 0.5,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-sf_3057934",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 秩父別町 【新米予約受付中】令和8年産 無洗米ななつぼし5kg&amp;無洗米ゆめぴりか5kg【R8SD2】",
-      "municipality": "",
-      "shop": "さとふる",
-      "price": 22000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-sf%2F3057934.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-sf_3057934",
-      "review_average": 4.67,
-      "review_count": 42,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 5000.0
-      },
-      "per_1000": 227.27,
-      "per_10000": 2272.7,
-      "cospa_score": 0.5,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furunavi_529869",
-      "source": "yahoo",
-      "category": "daily",
-      "name": "ふるさと納税 【和歌山工場製造】花王アタックZERO つめかえ用760g×5袋【ご家庭用】【KAO28】洗剤・洗濯洗剤 和歌山県和歌山市",
-      "municipality": "和歌山県和歌山市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F529869.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_529869",
-      "review_average": 4.4,
-      "review_count": 10,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 3800.0
-      },
-      "per_1000": 190.0,
-      "per_10000": 1900.0,
-      "cospa_score": 0.49,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-furusatochoice_4796816",
-      "source": "yahoo",
-      "category": "daily",
-      "name": "ふるさと納税 雑貨・日用品 和歌山県 和歌山市  和歌山工場製造 花王アタックZERO つめかえ用760g×5袋 ご家庭用 KAO28 ご家庭用 和歌山工場製造 洗剤 日用品…",
-      "municipality": "和歌山県和歌山市",
-      "shop": "ふるさとチョイス",
-      "price": 20000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurusatochoice%2F4796816.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furusatochoice_4796816",
-      "review_average": 4.89,
-      "review_count": 9,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 3800.0
-      },
-      "per_1000": 190.0,
-      "per_10000": 1900.0,
-      "cospa_score": 0.49,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_1521172",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 三川町 まいすたぁのつや姫 パックご飯 150g×24P HM1-018",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F1521172.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_1521172",
-      "review_average": 5.0,
-      "review_count": 4,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 3600.0
-      },
-      "per_1000": 225.0,
-      "per_10000": 2250.0,
-      "cospa_score": 0.49,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-y-furusato_3152504",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "ふるさと納税 碧南市 【年内発送】【玄米パックご飯】北海道産ゆめぴりか使用 150g×24個入り H074-725",
-      "municipality": "",
-      "shop": "Yahoo!ふるさと納税",
-      "price": 16000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fy-furusato%2F3152504.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/y-furusato_3152504",
-      "review_average": 4.43,
-      "review_count": 7,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 3600.0
-      },
-      "per_1000": 225.0,
-      "per_10000": 2250.0,
-      "cospa_score": 0.49,
-      "is_sample": false
-    },
-    {
       "id": "yahoo-y-sf_3045081",
       "source": "yahoo",
       "category": "rice",
@@ -9640,7 +9594,7 @@
       },
       "per_1000": 218.18,
       "per_10000": 2181.8,
-      "cospa_score": 0.48,
+      "cospa_score": 0.49,
       "is_sample": false
     },
     {
@@ -10081,25 +10035,25 @@
       "is_sample": false
     },
     {
-      "id": "yahoo-furunavi_464732",
+      "id": "yahoo-groin2-pork_20051",
       "source": "yahoo",
-      "category": "meat",
-      "name": "ふるさと納税 【スピード発送】牛肉 厳選 宮崎牛 赤身 スライス 計800g_C192-26-2W 宮崎県日南市",
-      "municipality": "宮崎県日南市",
-      "shop": "ふるなび(ふるさと納税)",
-      "price": 15000,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F464732.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_464732",
-      "review_average": 4.63,
-      "review_count": 212,
+      "category": "rice",
+      "name": "チャーシュー 焼豚 焼き豚 訳あり ワケアリ 訳アリ 切り落とし 切落し 個包装 国産 取り寄せ タレ たれ ラーメン用 業務用 500g チャーシュー麺",
+      "municipality": "",
+      "shop": "豚肉料理専門店グロワグロワ",
+      "price": 3333,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgroin2-pork%2F20051.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/groin2-pork_20051",
+      "review_average": 4.79,
+      "review_count": 14,
       "in_stock": true,
       "amount": {
         "kind": "weight",
         "unit": "g",
-        "value": 800.0
+        "value": 500.0
       },
-      "per_1000": 53.33,
-      "per_10000": 533.3,
+      "per_1000": 150.02,
+      "per_10000": 1500.2,
       "cospa_score": 0.34,
       "is_sample": false
     },
@@ -10146,29 +10100,6 @@
       },
       "per_1000": 148.37,
       "per_10000": 1483.7,
-      "cospa_score": 0.33,
-      "is_sample": false
-    },
-    {
-      "id": "yahoo-groin2-pork_20051",
-      "source": "yahoo",
-      "category": "rice",
-      "name": "チャーシュー 焼豚 焼き豚 訳あり ワケアリ 訳アリ 切り落とし 切落し 個包装 国産 取り寄せ タレ たれ ラーメン用 業務用 500g チャーシュー麺",
-      "municipality": "",
-      "shop": "豚肉料理専門店グロワグロワ",
-      "price": 3333,
-      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Fgroin2-pork%2F20051.html",
-      "image": "https://item-shopping.c.yimg.jp/i/l/groin2-pork_20051",
-      "review_average": 4.79,
-      "review_count": 14,
-      "in_stock": true,
-      "amount": {
-        "kind": "weight",
-        "unit": "g",
-        "value": 500.0
-      },
-      "per_1000": 150.02,
-      "per_10000": 1500.2,
       "cospa_score": 0.33,
       "is_sample": false
     },
@@ -10426,6 +10357,29 @@
       "is_sample": false
     },
     {
+      "id": "yahoo-furunavi_195576",
+      "source": "yahoo",
+      "category": "seafood",
+      "name": "ふるさと納税 [12月13日決済分まで年内配送]＜計300g＞いくら醤油漬け(鮭卵)150g×2P B-14012 北海道根室市",
+      "municipality": "北海道根室市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 25000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F195576.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_195576",
+      "review_average": 4.69,
+      "review_count": 32,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 300.0
+      },
+      "per_1000": 12.0,
+      "per_10000": 120.0,
+      "cospa_score": 0.29,
+      "is_sample": false
+    },
+    {
       "id": "yahoo-y-sf_1214660",
       "source": "yahoo",
       "category": "seafood",
@@ -10583,6 +10537,29 @@
       },
       "per_1000": 38.1,
       "per_10000": 381.0,
+      "cospa_score": 0.24,
+      "is_sample": false
+    },
+    {
+      "id": "yahoo-furunavi_213779",
+      "source": "yahoo",
+      "category": "meat",
+      "name": "ふるさと納税 淡路牛 赤身ミニステーキ　500g  ステーキ 兵庫県淡路市",
+      "municipality": "兵庫県淡路市",
+      "shop": "ふるなび(ふるさと納税)",
+      "price": 13000,
+      "url": "https://ck.jp.ap.valuecommerce.com/servlet/referral?sid=3788658&pid=892750502&vc_url=https%3A%2F%2Fstore.shopping.yahoo.co.jp%2Ffurunavi%2F213779.html",
+      "image": "https://item-shopping.c.yimg.jp/i/l/furunavi_213779",
+      "review_average": 4.42,
+      "review_count": 83,
+      "in_stock": true,
+      "amount": {
+        "kind": "weight",
+        "unit": "g",
+        "value": 500.0
+      },
+      "per_1000": 38.46,
+      "per_10000": 384.6,
       "cospa_score": 0.24,
       "is_sample": false
     },
